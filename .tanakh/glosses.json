@@ -1,0 +1,16809 @@
+{
+"format": "make-tanakh-glosses/1",
+"language": "jam",
+"source": {
+"repo": "larsgson/make-tanakh-work",
+"commit": "11031214",
+"editions": [
+"jam_BSB"
+],
+"chapters": 133
+},
+"licence": "CC0-1.0 (counts from our drafts); lexemes: MACULA Hebrew (WLC) via lexeme-spine-macula, CC BY 4.0",
+"lexemes": {
+"hbo:0001": [
+[
+"faada",
+46
+],
+[
+"faada dem",
+13
+],
+[
+"faada faada dem",
+6
+],
+[
+"fambili",
+1
+]
+],
+"hbo:0001b": [
+[
+"di",
+1
+]
+],
+"hbo:0006": [
+[
+"unu out",
+1
+],
+[
+"mash op",
+1
+]
+],
+"hbo:0014": [
+[
+"waahn",
+2
+]
+],
+"hbo:0015a": [
+[
+"mi faada",
+1
+]
+],
+"hbo:0033": [
+[
+"iebaiezrait",
+1
+]
+],
+"hbo:0041": [
+[
+"abinadab",
+1
+]
+],
+"hbo:0056": [
+[
+"im baal",
+1
+],
+[
+"kip baal",
+1
+]
+],
+"hbo:0057": [
+[
+"baal",
+1
+]
+],
+"hbo:0060": [
+[
+"baal",
+1
+],
+[
+"krai",
+1
+]
+],
+"hbo:0061": [
+[
+"bot",
+1
+]
+],
+"hbo:0065": [
+[
+"iebl mehuola",
+1
+]
+],
+"hbo:0068": [
+[
+"stuon",
+8
+],
+[
+"stuon dem",
+1
+]
+],
+"hbo:0085": [
+[
+"iebriyam",
+48
+],
+[
+"iebriyam iebriyam",
+1
+]
+],
+"hbo:0086": [
+[
+"ben nii",
+1
+]
+],
+"hbo:0087": [
+[
+"iebram",
+29
+]
+],
+"hbo:0113": [
+[
+"maasta",
+11
+],
+[
+"laad",
+5
+],
+[
+"im maasta",
+1
+]
+],
+"hbo:0120": [
+[
+"man",
+17
+],
+[
+"piipl",
+12
+],
+[
+"piipl dem",
+3
+]
+],
+"hbo:0121": [
+[
+"adam",
+2
+]
+],
+"hbo:0121a": [
+[
+"adam",
+1
+]
+],
+"hbo:0122": [
+[
+"red",
+1
+]
+],
+"hbo:0123": [
+[
+"iidom",
+1
+]
+],
+"hbo:0127": [
+[
+"grong",
+14
+],
+[
+"ort",
+5
+],
+[
+"lan",
+2
+]
+],
+"hbo:0132": [
+[
+"red red",
+2
+]
+],
+"hbo:0134": [
+[
+"bies dem",
+1
+]
+],
+"hbo:0136": [
+[
+"laad",
+8
+]
+],
+"hbo:0139": [
+[
+"adonai ziidek",
+1
+]
+],
+"hbo:0151": [
+[
+"adoram",
+1
+]
+],
+"hbo:0155": [
+[
+"kuot",
+1
+]
+],
+"hbo:0157": [
+[
+"lov",
+7
+],
+[
+"yu lov",
+2
+],
+[
+"mi lov",
+1
+]
+],
+"hbo:0160": [
+[
+"lov",
+1
+]
+],
+"hbo:0168": [
+[
+"tent",
+9
+],
+[
+"tent dem",
+2
+],
+[
+"yaad tent dem",
+1
+],
+[
+"yaad",
+1
+]
+],
+"hbo:0175": [
+[
+"ieran",
+25
+]
+],
+"hbo:0176": [
+[
+"ar",
+2
+]
+],
+"hbo:0182": [
+[
+"bout",
+1
+]
+],
+"hbo:0194": [
+[
+"kuda bi",
+1
+],
+[
+"miebi",
+1
+]
+],
+"hbo:0199": [
+[
+"bot",
+1
+]
+],
+"hbo:0213": [
+[
+"kwik",
+1
+]
+],
+"hbo:0215": [
+[
+"gi lait",
+3
+],
+[
+"it lait op",
+1
+]
+],
+"hbo:0216": [
+[
+"lait",
+9
+]
+],
+"hbo:0223": [
+[
+"yuuraiya",
+3
+]
+],
+"hbo:0226": [
+[
+"sain",
+6
+],
+[
+"sain dem",
+3
+]
+],
+"hbo:0227": [
+[
+"taim",
+3
+],
+[
+"den",
+2
+],
+[
+"dem taim de",
+1
+],
+[
+"wen",
+1
+]
+],
+"hbo:0241": [
+[
+"iez",
+2
+],
+[
+"ier",
+2
+]
+],
+"hbo:0251": [
+[
+"breda dem",
+29
+],
+[
+"breda",
+25
+],
+[
+"aneda",
+4
+],
+[
+"piipl",
+3
+],
+[
+"fambili",
+1
+],
+[
+"dem",
+1
+],
+[
+"ada",
+1
+]
+],
+"hbo:0256": [
+[
+"ieyab",
+8
+]
+],
+"hbo:0259": [
+[
+"wan",
+30
+],
+[
+"fos",
+6
+],
+[
+"siem",
+3
+],
+[
+"fos die",
+2
+],
+[
+"onggl likl",
+1
+],
+[
+"ilevn",
+1
+],
+[
+"non",
+1
+],
+[
+"ada wan",
+1
+]
+],
+"hbo:0260": [
+[
+"riid dem",
+1
+]
+],
+"hbo:0269": [
+[
+"sista",
+6
+]
+],
+"hbo:0270": [
+[
+"kech op",
+1
+],
+[
+"uol",
+1
+],
+[
+"dem get lan",
+1
+],
+[
+"grab",
+1
+]
+],
+"hbo:0272": [
+[
+"lan uon",
+1
+]
+],
+"hbo:0305": [
+[
+"if onggl",
+1
+]
+],
+"hbo:0310": [
+[
+"afta",
+33
+],
+[
+"fala",
+6
+],
+[
+"baka",
+1
+],
+[
+"sins",
+1
+],
+[
+"kraas",
+1
+],
+[
+"agen",
+1
+],
+[
+"grain",
+1
+],
+[
+"it",
+1
+]
+],
+"hbo:0312": [
+[
+"ada",
+11
+],
+[
+"muor",
+2
+],
+[
+"neda",
+2
+],
+[
+"neks",
+1
+],
+[
+"wan neda",
+1
+]
+],
+"hbo:0314": [
+[
+"taim kom",
+1
+]
+],
+"hbo:0322": [
+[
+"bak",
+1
+]
+],
+"hbo:0335": [
+[
+"we",
+1
+]
+],
+"hbo:0339": [
+[
+"siisaid",
+1
+]
+],
+"hbo:0341": [
+[
+"enimi dem",
+11
+]
+],
+"hbo:0342": [
+[
+"enimi",
+1
+]
+],
+"hbo:0346": [
+[
+"we",
+1
+]
+],
+"hbo:0348": [
+[
+"jezibel",
+1
+]
+],
+"hbo:0349": [
+[
+"ou",
+2
+]
+],
+"hbo:0352": [
+[
+"ram",
+2
+]
+],
+"hbo:0357": [
+[
+"iejalan",
+1
+]
+],
+"hbo:0362": [
+[
+"iilim",
+2
+]
+],
+"hbo:0367": [
+[
+"fried",
+1
+]
+],
+"hbo:0369": [
+[
+"no de",
+6
+],
+[
+"nobadi",
+6
+],
+[
+"nobadi kudn",
+4
+],
+[
+"no",
+4
+],
+[
+"nat",
+2
+],
+[
+"neva av no",
+2
+],
+[
+"neva",
+2
+],
+[
+"nobadi no de",
+2
+]
+],
+"hbo:0370": [
+[
+"wich paat",
+1
+]
+],
+"hbo:0376": [
+[
+"man",
+49
+],
+[
+"man dem",
+20
+],
+[
+"evri man",
+6
+],
+[
+"wan",
+5
+],
+[
+"nobadi",
+5
+],
+[
+"ozban",
+3
+],
+[
+"non",
+3
+],
+[
+"evri wan",
+3
+]
+],
+"hbo:0386": [
+[
+"diip",
+1
+]
+],
+"hbo:0389": [
+[
+"bot",
+3
+],
+[
+"onggl",
+2
+],
+[
+"jos",
+1
+]
+],
+"hbo:0398": [
+[
+"nyam",
+19
+],
+[
+"unu nyam",
+6
+],
+[
+"yu ago nyam",
+3
+],
+[
+"nyam op",
+3
+],
+[
+"dem nyam",
+3
+],
+[
+"im nyam",
+2
+],
+[
+"mi nyam",
+2
+],
+[
+"bon op",
+2
+]
+],
+"hbo:0400": [
+[
+"fuud",
+6
+],
+[
+"kyan nyam",
+1
+],
+[
+"nyam",
+1
+]
+],
+"hbo:0402": [
+[
+"fuud",
+2
+],
+[
+"nyam",
+2
+]
+],
+"hbo:0408": [
+[
+"no",
+21
+],
+[
+"kyaahn",
+1
+],
+[
+"mek no",
+1
+],
+[
+"no mek",
+1
+]
+],
+"hbo:0410": [
+[
+"gad",
+8
+]
+],
+"hbo:0413": [
+[
+"tu",
+248
+],
+[
+"iina",
+33
+],
+[
+"im",
+9
+],
+[
+"a",
+7
+],
+[
+"pan",
+7
+],
+[
+"mi",
+5
+],
+[
+"gens",
+5
+],
+[
+"dem",
+4
+]
+],
+"hbo:0423": [
+[
+"swier",
+1
+]
+],
+"hbo:0424": [
+[
+"chrii",
+1
+]
+],
+"hbo:0426": [
+[
+"gad",
+1
+]
+],
+"hbo:0428": [
+[
+"ya",
+6
+],
+[
+"dem ya",
+4
+],
+[
+"dem",
+3
+],
+[
+"dis",
+3
+],
+[
+"siem",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:0430": [
+[
+"gad",
+218
+],
+[
+"gad dem",
+15
+],
+[
+"im",
+1
+]
+],
+"hbo:0435": [
+[
+"eluul",
+1
+]
+],
+"hbo:0436": [
+[
+"chrii",
+1
+]
+],
+"hbo:0452": [
+[
+"ilaija",
+12
+]
+],
+"hbo:0461": [
+[
+"iliieza",
+1
+]
+],
+"hbo:0463": [
+[
+"iliyam",
+1
+]
+],
+"hbo:0477": [
+[
+"ilaisha",
+1
+]
+],
+"hbo:0481a": [
+[
+"tai op",
+1
+]
+],
+"hbo:0485": [
+[
+"bonch",
+2
+],
+[
+"bonch grien",
+1
+],
+[
+"wan",
+1
+]
+],
+"hbo:0490": [
+[
+"ozban ded",
+1
+]
+],
+"hbo:0505": [
+[
+"touzn",
+5
+],
+[
+"faati chrii",
+1
+],
+[
+"touzn dem",
+1
+]
+],
+"hbo:0517": [
+[
+"mada",
+10
+],
+[
+"mada dem",
+1
+],
+[
+"granmada",
+1
+]
+],
+"hbo:0518": [
+[
+"ef",
+16
+],
+[
+"ar",
+6
+],
+[
+"bot",
+5
+],
+[
+"if",
+3
+],
+[
+"onggl",
+3
+],
+[
+"naa",
+2
+],
+[
+"weda",
+2
+],
+[
+"non",
+1
+]
+],
+"hbo:0519": [
+[
+"sliev uman",
+4
+],
+[
+"uman wok",
+2
+],
+[
+"sorvant gyal",
+1
+]
+],
+"hbo:0520": [
+[
+"fut",
+7
+],
+[
+"sevn fut",
+2
+]
+],
+"hbo:0539": [
+[
+"dem biliiv",
+2
+],
+[
+"iebram biliiv",
+1
+],
+[
+"nuo chuu",
+1
+],
+[
+"dem wi biliiv",
+1
+],
+[
+"biliiv",
+1
+],
+[
+"unu chos",
+1
+],
+[
+"tan op",
+1
+]
+],
+"hbo:0553": [
+[
+"ago chranga",
+1
+],
+[
+"fried",
+1
+],
+[
+"manij",
+1
+]
+],
+"hbo:0559": [
+[
+"se",
+240
+],
+[
+"im se",
+48
+],
+[
+"dem se",
+22
+],
+[
+"shi se",
+12
+],
+[
+"tel",
+6
+],
+[
+"mi se",
+4
+],
+[
+"ansa",
+3
+],
+[
+"aks",
+3
+]
+],
+"hbo:0567": [
+[
+"amoraait",
+4
+],
+[
+"amoraait piipl",
+1
+],
+[
+"amoraait dem",
+1
+]
+],
+"hbo:0571": [
+[
+"chuu",
+3
+],
+[
+"chuut",
+2
+],
+[
+"di chuut",
+1
+]
+],
+"hbo:0572": [
+[
+"bag",
+4
+],
+[
+"bag dem",
+1
+]
+],
+"hbo:0575": [
+[
+"lang",
+2
+]
+],
+"hbo:0584": [
+[
+"gruon",
+1
+]
+],
+"hbo:0587": [
+[
+"wi",
+5
+]
+],
+"hbo:0589": [
+[
+"mi",
+31
+],
+[
+"tu",
+1
+]
+],
+"hbo:0591": [
+[
+"ship dem",
+1
+]
+],
+"hbo:0595": [
+[
+"mi",
+35
+]
+],
+"hbo:0609": [
+[
+"asa",
+4
+]
+],
+"hbo:0615": [
+[
+"prizna dem",
+1
+]
+],
+"hbo:0622": [
+[
+"gyada tugeda",
+3
+],
+[
+"im go",
+2
+],
+[
+"tek we",
+1
+],
+[
+"im put",
+1
+],
+[
+"yu ago ded",
+1
+],
+[
+"ded",
+1
+],
+[
+"suoja bak",
+1
+],
+[
+"gyada",
+1
+]
+],
+"hbo:0623": [
+[
+"iesaf",
+1
+]
+],
+"hbo:0631": [
+[
+"tai op",
+2
+],
+[
+"get redi",
+2
+],
+[
+"lak op",
+1
+],
+[
+"ago stie iina prizn",
+1
+],
+[
+"stie",
+1
+]
+],
+"hbo:0637": [
+[
+"so",
+1
+],
+[
+"ou moch muor",
+1
+]
+],
+"hbo:0639": [
+[
+"beks",
+7
+],
+[
+"nuoz",
+2
+],
+[
+"fies",
+2
+]
+],
+"hbo:0644a": [
+[
+"biekin",
+1
+]
+],
+"hbo:0646": [
+[
+"efod",
+1
+]
+],
+"hbo:0653": [
+[
+"daak daak",
+1
+]
+],
+"hbo:0676": [
+[
+"fingga",
+1
+]
+],
+"hbo:0680": [
+[
+"yu kip",
+1
+]
+],
+"hbo:0681": [
+[
+"nier",
+1
+]
+],
+"hbo:0697": [
+[
+"graasapa",
+3
+],
+[
+"graasapa dem",
+2
+]
+],
+"hbo:0702": [
+[
+"fuo",
+7
+],
+[
+"fuotiin",
+1
+]
+],
+"hbo:0705": [
+[
+"faati",
+14
+]
+],
+"hbo:0713": [
+[
+"porpl",
+1
+]
+],
+"hbo:0727": [
+[
+"baks",
+9
+],
+[
+"kofin",
+1
+]
+],
+"hbo:0730": [
+[
+"siida",
+1
+]
+],
+"hbo:0734": [
+[
+"wie",
+1
+]
+],
+"hbo:0736": [
+[
+"gruup",
+1
+]
+],
+"hbo:0748": [
+[
+"kyan liv lang",
+1
+],
+[
+"liv lang",
+1
+],
+[
+"ago liv",
+1
+]
+],
+"hbo:0753": [
+[
+"lang",
+2
+]
+],
+"hbo:0758": [
+[
+"ieram",
+4
+],
+[
+"ieram piipl",
+1
+]
+],
+"hbo:0761": [
+[
+"ieram",
+3
+]
+],
+"hbo:0775": [
+[
+"arfaksad",
+2
+]
+],
+"hbo:0776": [
+[
+"konchri",
+84
+],
+[
+"ort",
+63
+],
+[
+"lan",
+48
+],
+[
+"grong",
+12
+],
+[
+"di grong",
+3
+],
+[
+"worl",
+3
+],
+[
+"paat",
+3
+],
+[
+"konchri dem",
+2
+]
+],
+"hbo:0779": [
+[
+"kos",
+2
+],
+[
+"mi ago kos",
+1
+],
+[
+"enibadi kos",
+1
+],
+[
+"mek get kos",
+1
+]
+],
+"hbo:0780": [
+[
+"ararat",
+1
+]
+],
+"hbo:0783": [
+[
+"aatazoksiiz",
+1
+]
+],
+"hbo:0784": [
+[
+"faiya",
+16
+],
+[
+"laitnin",
+2
+],
+[
+"di faiya",
+1
+]
+],
+"hbo:0801": [
+[
+"sakrifais bon",
+1
+]
+],
+"hbo:0802": [
+[
+"waif",
+33
+],
+[
+"uman",
+20
+],
+[
+"waif dem",
+8
+],
+[
+"uman dem",
+4
+],
+[
+"di uman",
+1
+],
+[
+"marid",
+1
+],
+[
+"wan uman",
+1
+]
+],
+"hbo:0804": [
+[
+"asiriya",
+3
+],
+[
+"ashor",
+1
+]
+],
+"hbo:0817": [
+[
+"sakrifais fi sin",
+1
+]
+],
+"hbo:0819": [
+[
+"gilti",
+1
+],
+[
+"rang du",
+1
+]
+],
+"hbo:0821": [
+[
+"nait",
+1
+]
+],
+"hbo:0834": [
+[
+"we",
+205
+],
+[
+"wa",
+15
+],
+[
+"laik",
+8
+],
+[
+"ou",
+7
+],
+[
+"wen",
+7
+],
+[
+"we de",
+6
+],
+[
+"kaaz",
+6
+],
+[
+"jos",
+4
+]
+],
+"hbo:0836": [
+[
+"asha",
+2
+]
+],
+"hbo:0842": [
+[
+"ashera",
+1
+],
+[
+"ashera puos",
+1
+]
+],
+"hbo:0853": [
+[
+"im",
+35
+],
+[
+"dem",
+31
+],
+[
+"it",
+17
+],
+[
+"yu",
+8
+],
+[
+"unu",
+8
+],
+[
+"ar",
+6
+],
+[
+"pan",
+5
+],
+[
+"mi",
+5
+]
+],
+"hbo:0854": [
+[
+"wid",
+52
+],
+[
+"tu",
+4
+],
+[
+"fram",
+2
+],
+[
+"an",
+1
+],
+[
+"we",
+1
+],
+[
+"shi av",
+1
+],
+[
+"a",
+1
+],
+[
+"nier",
+1
+]
+],
+"hbo:0856": [
+[
+"etbieyal",
+1
+]
+],
+"hbo:0859": [
+[
+"yu",
+44
+],
+[
+"yu yu",
+1
+],
+[
+"unu",
+1
+]
+],
+"hbo:0859a": [
+[
+"unu",
+20
+]
+],
+"hbo:0865": [
+[
+"bifuo",
+1
+]
+],
+"hbo:0871a": [
+[
+"iina",
+307
+],
+[
+"pan",
+74
+],
+[
+"wid",
+54
+],
+[
+"wen",
+28
+],
+[
+"a",
+22
+],
+[
+"chuu",
+17
+],
+[
+"uova",
+15
+],
+[
+"fi",
+15
+]
+],
+"hbo:0871b": [
+[
+"bies pan",
+1
+],
+[
+"iina",
+1
+]
+],
+"hbo:0875": [
+[
+"wel",
+2
+]
+],
+"hbo:0881": [
+[
+"biirot",
+1
+]
+],
+"hbo:0883": [
+[
+"wel wel wan liv si mi",
+1
+]
+],
+"hbo:0884": [
+[
+"biiyashiiba",
+2
+]
+],
+"hbo:0894": [
+[
+"babilan",
+6
+],
+[
+"biebl",
+1
+]
+],
+"hbo:0899": [
+[
+"kluoz",
+7
+]
+],
+"hbo:0905": [
+[
+"wan",
+2
+],
+[
+"bai",
+1
+],
+[
+"kount",
+1
+],
+[
+"no",
+1
+]
+],
+"hbo:0905a": [
+[
+"tik dem",
+4
+]
+],
+"hbo:0908": [
+[
+"pik",
+1
+]
+],
+"hbo:0914": [
+[
+"plit",
+4
+],
+[
+"im plit",
+1
+]
+],
+"hbo:0922": [
+[
+"it did emti",
+1
+]
+],
+"hbo:0926": [
+[
+"dem fraitn",
+1
+]
+],
+"hbo:0929": [
+[
+"animal",
+9
+],
+[
+"animal dem",
+4
+],
+[
+"animal we piipl kip",
+2
+],
+[
+"animal dem we piipl kip",
+1
+],
+[
+"di animal dem we piipl kip",
+1
+]
+],
+"hbo:0935": [
+[
+"kom",
+36
+],
+[
+"go",
+12
+],
+[
+"bring",
+11
+],
+[
+"dem kom",
+9
+],
+[
+"im kom",
+6
+],
+[
+"kyari",
+4
+],
+[
+"yu bring",
+3
+],
+[
+"unu kom",
+3
+]
+],
+"hbo:0943": [
+[
+"waak roun roun",
+1
+]
+],
+"hbo:0953": [
+[
+"uol",
+5
+],
+[
+"prizn",
+2
+],
+[
+"uol dem",
+1
+]
+],
+"hbo:0954": [
+[
+"dem shiem",
+1
+]
+],
+"hbo:0954a": [
+[
+"tek lang",
+1
+]
+],
+"hbo:0957": [
+[
+"sitn tek",
+1
+]
+],
+"hbo:0959": [
+[
+"luk dong pan",
+2
+],
+[
+"disrispek",
+1
+],
+[
+"dem luk dong pan",
+1
+]
+],
+"hbo:0961": [
+[
+"tek we tingz",
+1
+]
+],
+"hbo:0974": [
+[
+"ago tes",
+1
+],
+[
+"kyan tes",
+1
+]
+],
+"hbo:0977": [
+[
+"pik",
+3
+],
+[
+"bes",
+2
+],
+[
+"chuuz",
+1
+],
+[
+"mi pik",
+1
+]
+],
+"hbo:0990": [
+[
+"beli",
+2
+],
+[
+"av",
+1
+]
+],
+"hbo:0992": [
+[
+"nots",
+1
+]
+],
+"hbo:0994": [
+[
+"du",
+2
+]
+],
+"hbo:0995": [
+[
+"sens",
+1
+],
+[
+"kuda andastan",
+1
+]
+],
+"hbo:0996": [
+[
+"bitwiin",
+12
+],
+[
+"plit",
+5
+],
+[
+"fram",
+4
+],
+[
+"unu",
+3
+],
+[
+"yu",
+3
+],
+[
+"wen",
+1
+]
+],
+"hbo:1004": [
+[
+"ous",
+34
+],
+[
+"fambili",
+14
+],
+[
+"yaad",
+9
+],
+[
+"ous dem",
+8
+],
+[
+"prizn",
+4
+],
+[
+"piipl",
+3
+],
+[
+"piipl dem",
+3
+],
+[
+"plies",
+2
+]
+],
+"hbo:1008": [
+[
+"betel",
+2
+]
+],
+"hbo:1022": [
+[
+"betliyem",
+1
+]
+],
+"hbo:1029": [
+[
+"bet shita",
+1
+]
+],
+"hbo:1032": [
+[
+"bet uoran",
+2
+]
+],
+"hbo:1047": [
+[
+"bet piyor",
+1
+]
+],
+"hbo:1058": [
+[
+"baal",
+6
+],
+[
+"krai",
+2
+]
+],
+"hbo:1060": [
+[
+"fos pikni",
+9
+]
+],
+"hbo:1061": [
+[
+"fos raip",
+1
+]
+],
+"hbo:1062": [
+[
+"evriting pikni",
+3
+]
+],
+"hbo:1065": [
+[
+"baal",
+1
+]
+],
+"hbo:1087": [
+[
+"uol",
+2
+]
+],
+"hbo:1097": [
+[
+"neva",
+1
+]
+],
+"hbo:1101": [
+[
+"kanfyuuz",
+2
+]
+],
+"hbo:1104": [
+[
+"swala dong",
+2
+]
+],
+"hbo:1115": [
+[
+"no",
+1
+],
+[
+"kudn",
+1
+],
+[
+"notn",
+1
+]
+],
+"hbo:1116": [
+[
+"ai plies dem",
+1
+]
+],
+"hbo:1121": [
+[
+"piipl dem",
+70
+],
+[
+"bwai pikni",
+65
+],
+[
+"bwai pikni dem",
+30
+],
+[
+"pikni dem",
+9
+],
+[
+"did uol",
+6
+],
+[
+"bwai",
+6
+],
+[
+"uol",
+5
+],
+[
+"pikni",
+4
+]
+],
+"hbo:1129": [
+[
+"bil",
+10
+],
+[
+"mek",
+1
+],
+[
+"mek wi bil",
+1
+],
+[
+"did a bil",
+1
+],
+[
+"iebram bil",
+1
+],
+[
+"mi kyan get pikni",
+1
+],
+[
+"im bil",
+1
+],
+[
+"ago bil",
+1
+]
+],
+"hbo:1143": [
+[
+"bitwiin",
+1
+]
+],
+"hbo:1144": [
+[
+"benjamin",
+5
+]
+],
+"hbo:1157": [
+[
+"baka",
+1
+],
+[
+"fi",
+1
+]
+],
+"hbo:1165": [
+[
+"animal dem",
+2
+]
+],
+"hbo:1166": [
+[
+"did de laik ozban",
+1
+]
+],
+"hbo:1167": [
+[
+"man",
+1
+]
+],
+"hbo:1168": [
+[
+"bieyal",
+10
+]
+],
+"hbo:1189": [
+[
+"baal ziifon",
+2
+]
+],
+"hbo:1197": [
+[
+"de",
+1
+],
+[
+"bon op",
+1
+]
+],
+"hbo:1208": [
+[
+"waal",
+1
+]
+],
+"hbo:1215": [
+[
+"gud",
+1
+]
+],
+"hbo:1219b": [
+[
+"go aad",
+1
+]
+],
+"hbo:1234": [
+[
+"im chap",
+1
+],
+[
+"plit",
+1
+],
+[
+"plit op",
+1
+],
+[
+"bos",
+1
+]
+],
+"hbo:1237": [
+[
+"plien",
+1
+],
+[
+"lou plies dem",
+1
+]
+],
+"hbo:1240": [
+[
+"fain out",
+1
+]
+],
+"hbo:1241": [
+[
+"kou",
+3
+],
+[
+"kou dem",
+1
+]
+],
+"hbo:1242": [
+[
+"maanin",
+20
+]
+],
+"hbo:1245": [
+[
+"im chrai",
+1
+],
+[
+"beg",
+1
+]
+],
+"hbo:1250": [
+[
+"grien",
+2
+]
+],
+"hbo:1254": [
+[
+"mek",
+4
+],
+[
+"im mek",
+2
+],
+[
+"mi mek",
+1
+],
+[
+"du",
+1
+]
+],
+"hbo:1259": [
+[
+"ais",
+8
+],
+[
+"iel",
+1
+]
+],
+"hbo:1262": [
+[
+"nyam",
+1
+]
+],
+"hbo:1272": [
+[
+"ron we",
+2
+],
+[
+"shi ron we",
+1
+],
+[
+"ron go",
+1
+]
+],
+"hbo:1277": [
+[
+"big",
+1
+],
+[
+"fat",
+1
+]
+],
+"hbo:1280": [
+[
+"bar dem",
+1
+]
+],
+"hbo:1285": [
+[
+"pramis",
+38
+],
+[
+"plan",
+1
+]
+],
+"hbo:1288": [
+[
+"bles",
+12
+],
+[
+"mi ago bles",
+4
+],
+[
+"im bles",
+3
+],
+[
+"ago get bles",
+2
+],
+[
+"priez",
+2
+],
+[
+"mi ago bles dem bles",
+1
+],
+[
+"mek bles",
+1
+],
+[
+"mi ago bles fi shuor",
+1
+]
+],
+"hbo:1293": [
+[
+"blesn",
+7
+],
+[
+"gif",
+2
+],
+[
+"bles",
+1
+]
+],
+"hbo:1300": [
+[
+"laitnin",
+1
+]
+],
+"hbo:1310": [
+[
+"bwail",
+1
+]
+],
+"hbo:1311": [
+[
+"bwail",
+1
+]
+],
+"hbo:1320": [
+[
+"sitn",
+7
+],
+[
+"flesh",
+5
+],
+[
+"miit",
+5
+],
+[
+"skin",
+3
+],
+[
+"sumadi",
+1
+],
+[
+"piipl",
+1
+]
+],
+"hbo:1322": [
+[
+"shiem",
+1
+]
+],
+"hbo:1323": [
+[
+"daata",
+11
+],
+[
+"daata dem",
+3
+],
+[
+"daata pikni dem",
+1
+],
+[
+"granpikni gyal dem",
+1
+],
+[
+"gyal biebi",
+1
+],
+[
+"uman",
+1
+],
+[
+"gyal pikni",
+1
+]
+],
+"hbo:1328": [
+[
+"betyuuel",
+3
+]
+],
+"hbo:1339": [
+[
+"batsheba",
+1
+]
+],
+"hbo:1342": [
+[
+"griet griet",
+2
+]
+],
+"hbo:1363": [
+[
+"ai",
+1
+]
+],
+"hbo:1366": [
+[
+"konchri",
+1
+],
+[
+"paat",
+1
+]
+],
+"hbo:1368": [
+[
+"suoja dem",
+2
+],
+[
+"suoja",
+1
+],
+[
+"chrang suoja",
+1
+],
+[
+"powaful",
+1
+]
+],
+"hbo:1369": [
+[
+"win",
+1
+]
+],
+"hbo:1375": [
+[
+"kop",
+2
+]
+],
+"hbo:1376": [
+[
+"baas",
+1
+]
+],
+"hbo:1377": [
+[
+"plies king mada",
+1
+]
+],
+"hbo:1391": [
+[
+"gibiyan",
+7
+]
+],
+"hbo:1396": [
+[
+"riich",
+1
+]
+],
+"hbo:1397": [
+[
+"man",
+1
+]
+],
+"hbo:1404": [
+[
+"baas",
+2
+],
+[
+"uman sorv",
+1
+]
+],
+"hbo:1406": [
+[
+"ruuf",
+3
+]
+],
+"hbo:1413a": [
+[
+"kot op demself",
+1
+]
+],
+"hbo:1415": [
+[
+"said dem",
+1
+]
+],
+"hbo:1416": [
+[
+"gruup",
+4
+],
+[
+"gruup raid",
+1
+]
+],
+"hbo:1419": [
+[
+"big",
+18
+],
+[
+"big big",
+2
+],
+[
+"uolda",
+2
+],
+[
+"loud",
+2
+],
+[
+"griet",
+2
+],
+[
+"louda",
+2
+],
+[
+"biga",
+1
+],
+[
+"aad aad",
+1
+]
+],
+"hbo:1423": [
+[
+"biebi",
+1
+]
+],
+"hbo:1431": [
+[
+"gruo op",
+3
+],
+[
+"mi ago mek big",
+1
+],
+[
+"gruo",
+1
+],
+[
+"im gruo op",
+1
+],
+[
+"mi ago bi muor",
+1
+],
+[
+"big",
+1
+]
+],
+"hbo:1433": [
+[
+"so moch",
+1
+]
+],
+"hbo:1439": [
+[
+"gidiyan",
+13
+]
+],
+"hbo:1470": [
+[
+"guozan",
+1
+]
+],
+"hbo:1471": [
+[
+"nieshan",
+17
+],
+[
+"nieshan dem",
+2
+],
+[
+"piipl",
+2
+],
+[
+"konchri dem",
+2
+],
+[
+"wan nieshan",
+1
+],
+[
+"piipl dem we a no juu",
+1
+]
+],
+"hbo:1478": [
+[
+"ago ded",
+1
+],
+[
+"im tek laas bret",
+1
+],
+[
+"tek laas bret",
+1
+]
+],
+"hbo:1481": [
+[
+"liv",
+1
+]
+],
+"hbo:1492": [
+[
+"skin",
+1
+],
+[
+"it",
+1
+]
+],
+"hbo:1512": [
+[
+"beli",
+1
+]
+],
+"hbo:1516": [
+[
+"lou plies",
+1
+]
+],
+"hbo:1537": [
+[
+"gilgal",
+4
+]
+],
+"hbo:1538": [
+[
+"iich",
+1
+]
+],
+"hbo:1540": [
+[
+"kyari we go",
+2
+],
+[
+"get nyuuz",
+1
+]
+],
+"hbo:1544": [
+[
+"faalz gad dem",
+1
+]
+],
+"hbo:1548": [
+[
+"kot ier",
+1
+]
+],
+"hbo:1551": [
+[
+"gyalalii",
+1
+]
+],
+"hbo:1555": [
+[
+"golaiyat",
+1
+]
+],
+"hbo:1558": [
+[
+"sieka",
+1
+]
+],
+"hbo:1568": [
+[
+"gilyad",
+4
+]
+],
+"hbo:1571": [
+[
+"tu",
+16
+],
+[
+"iivn",
+7
+],
+[
+"an",
+4
+],
+[
+"nou",
+1
+],
+[
+"nat",
+1
+],
+[
+"an nat",
+1
+],
+[
+"mi tu",
+1
+],
+[
+"bot",
+1
+]
+],
+"hbo:1573": [
+[
+"riid",
+1
+]
+],
+"hbo:1580": [
+[
+"tap jringk",
+2
+]
+],
+"hbo:1581": [
+[
+"kyamil dem",
+4
+],
+[
+"kyamil",
+1
+]
+],
+"hbo:1588": [
+[
+"gyaadn",
+11
+]
+],
+"hbo:1589": [
+[
+"tiif",
+1
+]
+],
+"hbo:1613": [
+[
+"gofa",
+1
+]
+],
+"hbo:1616": [
+[
+"farina",
+1
+],
+[
+"chrienja",
+1
+]
+],
+"hbo:1622": [
+[
+"gorgashait dem",
+1
+]
+],
+"hbo:1644": [
+[
+"im ron out",
+1
+],
+[
+"ron",
+1
+],
+[
+"im ago jraiv",
+1
+],
+[
+"jraiv out",
+1
+]
+],
+"hbo:1648": [
+[
+"gorshom",
+1
+]
+],
+"hbo:1653": [
+[
+"rien",
+2
+]
+],
+"hbo:1657": [
+[
+"guoshen",
+3
+]
+],
+"hbo:1660": [
+[
+"uol",
+1
+]
+],
+"hbo:1661": [
+[
+"gat",
+1
+]
+],
+"hbo:1681": [
+[
+"bad tingz",
+1
+]
+],
+"hbo:1688a": [
+[
+"diiba",
+1
+]
+],
+"hbo:1692": [
+[
+"jain op",
+1
+],
+[
+"ron afta kech",
+1
+]
+],
+"hbo:1696": [
+[
+"se",
+16
+],
+[
+"taak",
+15
+],
+[
+"tel",
+9
+],
+[
+"pramis",
+3
+],
+[
+"did tel",
+2
+],
+[
+"unu se",
+2
+],
+[
+"im did pramis",
+1
+],
+[
+"prie",
+1
+]
+],
+"hbo:1697": [
+[
+"wod",
+10
+],
+[
+"wa se",
+7
+],
+[
+"wod dem",
+6
+],
+[
+"se",
+6
+],
+[
+"ting",
+4
+],
+[
+"sitn",
+3
+],
+[
+"tel",
+3
+],
+[
+"taak",
+2
+]
+],
+"hbo:1698": [
+[
+"siknis",
+2
+]
+],
+"hbo:1706": [
+[
+"oni",
+4
+]
+],
+"hbo:1710": [
+[
+"di fish",
+2
+]
+],
+"hbo:1715": [
+[
+"grien",
+1
+]
+],
+"hbo:1732": [
+[
+"dievid",
+39
+]
+],
+"hbo:1755": [
+[
+"piipl",
+3
+],
+[
+"piipl dem",
+2
+],
+[
+"piipl taim",
+1
+],
+[
+"piipl piipl",
+1
+]
+],
+"hbo:1766": [
+[
+"mek sofa",
+1
+]
+],
+"hbo:1767": [
+[
+"iip",
+1
+]
+],
+"hbo:1768": [
+[
+"kaaz",
+1
+],
+[
+"we",
+1
+]
+],
+"hbo:1785": [
+[
+"waal",
+1
+]
+],
+"hbo:1792": [
+[
+"mash op",
+2
+]
+],
+"hbo:1800": [
+[
+"maaga",
+1
+]
+],
+"hbo:1818": [
+[
+"blod",
+10
+]
+],
+"hbo:1823": [
+[
+"bi laik",
+1
+]
+],
+"hbo:1826": [
+[
+"tan stil",
+2
+]
+],
+"hbo:1826a": [
+[
+"kip kwaiyat",
+1
+]
+],
+"hbo:1834": [
+[
+"damaskos",
+1
+]
+],
+"hbo:1835": [
+[
+"dan",
+3
+]
+],
+"hbo:1847": [
+[
+"nuo",
+2
+]
+],
+"hbo:1847b": [
+[
+"wa nuo",
+1
+]
+],
+"hbo:1851": [
+[
+"maaga",
+3
+],
+[
+"fain",
+1
+]
+],
+"hbo:1854": [
+[
+"ton powda",
+1
+]
+],
+"hbo:1856": [
+[
+"juk",
+2
+]
+],
+"hbo:1863": [
+[
+"bad bush",
+1
+]
+],
+"hbo:1870": [
+[
+"wie",
+10
+],
+[
+"wie dem",
+4
+],
+[
+"pan ruod",
+2
+],
+[
+"ruod",
+2
+],
+[
+"di wie",
+1
+],
+[
+"waak",
+1
+],
+[
+"iez",
+1
+],
+[
+"ou liv",
+1
+]
+],
+"hbo:1875": [
+[
+"aks",
+1
+],
+[
+"fain out",
+1
+],
+[
+"stodi",
+1
+]
+],
+"hbo:1876": [
+[
+"mek bier",
+1
+]
+],
+"hbo:1877": [
+[
+"griin tingz",
+2
+]
+],
+"hbo:1882": [
+[
+"laa",
+1
+]
+],
+"hbo:1886": [
+[
+"duotan",
+2
+]
+],
+"hbo:1886a": [
+[
+"di",
+768
+],
+[
+"dis",
+51
+],
+[
+"tide",
+22
+],
+[
+"we",
+17
+],
+[
+"da",
+16
+],
+[
+"piipl",
+12
+],
+[
+"a",
+10
+],
+[
+"gad",
+10
+]
+],
+"hbo:1886b": [
+[
+"a",
+2
+],
+[
+"ef",
+1
+],
+[
+"a no",
+1
+],
+[
+"weda",
+1
+],
+[
+"ar",
+1
+]
+],
+"hbo:1886c": [
+[
+"iina",
+13
+],
+[
+"iijip",
+11
+],
+[
+"a",
+10
+],
+[
+"grong",
+4
+],
+[
+"de",
+3
+],
+[
+"pan",
+3
+],
+[
+"dong",
+2
+],
+[
+"op",
+2
+]
+],
+"hbo:1886d": [
+[
+"ar",
+70
+],
+[
+"it",
+37
+],
+[
+"shi",
+6
+],
+[
+"difrant difrant",
+3
+],
+[
+"pan",
+3
+],
+[
+"kaina",
+2
+],
+[
+"de",
+2
+],
+[
+"chuu",
+2
+]
+],
+"hbo:1886j": [
+[
+"kom",
+7
+],
+[
+"gi",
+2
+],
+[
+"sel",
+1
+],
+[
+"swier",
+1
+],
+[
+"som",
+1
+],
+[
+"it",
+1
+],
+[
+"stie",
+1
+],
+[
+"av",
+1
+]
+],
+"hbo:1904": [
+[
+"iegar",
+10
+]
+],
+"hbo:1930a": [
+[
+"im",
+52
+],
+[
+"it",
+13
+],
+[
+"difrant difrant",
+4
+],
+[
+"kaina",
+2
+],
+[
+"dem",
+2
+],
+[
+"aneda",
+1
+],
+[
+"iebram",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:1931": [
+[
+"im",
+35
+],
+[
+"dem",
+6
+],
+[
+"da de",
+5
+],
+[
+"a",
+5
+],
+[
+"a im",
+5
+],
+[
+"it",
+4
+],
+[
+"dat",
+4
+],
+[
+"de",
+3
+]
+],
+"hbo:1931a": [
+[
+"it",
+6
+],
+[
+"shi",
+4
+],
+[
+"a shi",
+1
+],
+[
+"da de",
+1
+],
+[
+"rieyab",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:1933a": [
+[
+"bi",
+1
+]
+],
+"hbo:1944": [
+[
+"uoyam",
+1
+]
+],
+"hbo:1954": [
+[
+"uoshiya",
+1
+]
+],
+"hbo:1958b": [
+[
+"im",
+1
+]
+],
+"hbo:1961": [
+[
+"did",
+20
+],
+[
+"kom",
+18
+],
+[
+"did de",
+13
+],
+[
+"ago bi",
+11
+],
+[
+"a it apm",
+6
+],
+[
+"apm",
+5
+],
+[
+"it ton",
+5
+],
+[
+"mek de",
+4
+]
+],
+"hbo:1964": [
+[
+"ous",
+1
+]
+],
+"hbo:1976": [
+[
+"dis",
+1
+]
+],
+"hbo:1980": [
+[
+"go",
+40
+],
+[
+"waak",
+10
+],
+[
+"kom",
+5
+],
+[
+"dem go",
+5
+],
+[
+"shi go",
+4
+],
+[
+"fala",
+3
+],
+[
+"a waak",
+2
+],
+[
+"waak aan",
+2
+]
+],
+"hbo:1984a": [
+[
+"priez",
+3
+]
+],
+"hbo:1988": [
+[
+"nier",
+1
+],
+[
+"so",
+1
+]
+],
+"hbo:1992": [
+[
+"dem",
+16
+],
+[
+"dat",
+1
+],
+[
+"man dem",
+1
+]
+],
+"hbo:1995": [
+[
+"nof",
+2
+],
+[
+"big",
+1
+],
+[
+"piipl",
+1
+]
+],
+"hbo:2000": [
+[
+"mek kanfyuuz",
+1
+]
+],
+"hbo:2004": [
+[
+"dem",
+2
+]
+],
+"hbo:2005": [
+[
+"luk ya",
+4
+],
+[
+"ef",
+1
+]
+],
+"hbo:2007": [
+[
+"dem",
+1
+],
+[
+"iina",
+1
+]
+],
+"hbo:2008": [
+[
+"ya",
+4
+],
+[
+"nou",
+1
+]
+],
+"hbo:2009": [
+[
+"luk ya",
+45
+],
+[
+"si ya",
+6
+],
+[
+"dis",
+2
+],
+[
+"si se",
+1
+],
+[
+"si",
+1
+],
+[
+"so",
+1
+],
+[
+"den",
+1
+],
+[
+"ef",
+1
+]
+],
+"hbo:2013": [
+[
+"mek kip kwaiyat",
+1
+]
+],
+"hbo:2015": [
+[
+"ton roun roun",
+1
+],
+[
+"ton",
+1
+],
+[
+"chienj",
+1
+],
+[
+"ruol dong",
+1
+],
+[
+"it ton",
+1
+]
+],
+"hbo:2022": [
+[
+"mountn",
+12
+],
+[
+"mount",
+7
+],
+[
+"il dem",
+3
+],
+[
+"mountn dem",
+2
+],
+[
+"mountn mountn dem",
+1
+],
+[
+"il",
+1
+]
+],
+"hbo:2026": [
+[
+"kil",
+3
+],
+[
+"mi ago kil",
+1
+],
+[
+"mek wi kil",
+1
+],
+[
+"wi kil",
+1
+]
+],
+"hbo:2029": [
+[
+"shi get biebi",
+4
+],
+[
+"get biebi",
+4
+]
+],
+"hbo:2030": [
+[
+"get biebi",
+1
+]
+],
+"hbo:2032": [
+[
+"av biebi",
+1
+]
+],
+"hbo:2048": [
+[
+"mek fon",
+1
+]
+],
+"hbo:2050b": [
+[
+"an",
+516
+],
+[
+"so",
+39
+],
+[
+"bot",
+37
+],
+[
+"den",
+26
+],
+[
+"nou",
+10
+],
+[
+"kom",
+6
+],
+[
+"se",
+6
+],
+[
+"ar",
+6
+]
+],
+"hbo:2050c": [
+[
+"im",
+511
+],
+[
+"it",
+50
+],
+[
+"dem",
+31
+],
+[
+"imself",
+4
+],
+[
+"aneda",
+4
+],
+[
+"siid",
+2
+],
+[
+"iina",
+2
+],
+[
+"fi",
+2
+]
+],
+"hbo:2050d": [
+[
+"an",
+2
+]
+],
+"hbo:2063": [
+[
+"dis",
+33
+],
+[
+"ar",
+2
+],
+[
+"di ada wan",
+1
+],
+[
+"liiya",
+1
+],
+[
+"ya",
+1
+],
+[
+"dat",
+1
+]
+],
+"hbo:2074": [
+[
+"zebyulan",
+2
+]
+],
+"hbo:2076": [
+[
+"mek sakrifais",
+2
+]
+],
+"hbo:2077": [
+[
+"sakrifais",
+2
+]
+],
+"hbo:2088": [
+[
+"dis",
+52
+],
+[
+"ya",
+6
+],
+[
+"tide",
+5
+],
+[
+"da de",
+4
+],
+[
+"dat",
+2
+],
+[
+"siem",
+2
+],
+[
+"nou",
+1
+],
+[
+"de",
+1
+]
+],
+"hbo:2091": [
+[
+"guol",
+9
+]
+],
+"hbo:2100": [
+[
+"ron",
+3
+]
+],
+"hbo:2108": [
+[
+"bot",
+2
+]
+],
+"hbo:2115": [
+[
+"im krosh",
+1
+]
+],
+"hbo:2132": [
+[
+"aliv",
+1
+]
+],
+"hbo:2142": [
+[
+"memba",
+8
+],
+[
+"mi memba",
+2
+],
+[
+"mi wi memba",
+1
+]
+],
+"hbo:2143": [
+[
+"memba",
+1
+]
+],
+"hbo:2145": [
+[
+"man",
+3
+],
+[
+"man animal",
+2
+],
+[
+"man bwai",
+1
+]
+],
+"hbo:2161": [
+[
+"dem plan",
+1
+]
+],
+"hbo:2173": [
+[
+"bes tingz",
+1
+]
+],
+"hbo:2176": [
+[
+"sang",
+1
+]
+],
+"hbo:2180": [
+[
+"tiel",
+1
+]
+],
+"hbo:2181": [
+[
+"dem lef",
+1
+],
+[
+"lef worship",
+1
+]
+],
+"hbo:2184": [
+[
+"sin",
+1
+]
+],
+"hbo:2185": [
+[
+"sliip wid man fi moni",
+2
+]
+],
+"hbo:2188": [
+[
+"swet",
+1
+]
+],
+"hbo:2199": [
+[
+"dem baal out",
+1
+],
+[
+"kom out",
+1
+]
+],
+"hbo:2203": [
+[
+"pich",
+1
+]
+],
+"hbo:2204": [
+[
+"did uol",
+2
+],
+[
+"mi uol",
+1
+],
+[
+"uol",
+1
+]
+],
+"hbo:2205": [
+[
+"elda dem",
+7
+],
+[
+"uol",
+2
+],
+[
+"uol muos",
+1
+],
+[
+"uol uol",
+1
+]
+],
+"hbo:2208": [
+[
+"uol iej",
+1
+],
+[
+"uol",
+1
+]
+],
+"hbo:2209": [
+[
+"uol",
+1
+]
+],
+"hbo:2219": [
+[
+"im skyata",
+1
+]
+],
+"hbo:2232": [
+[
+"we bier",
+3
+],
+[
+"wid iina it",
+1
+],
+[
+"plaant",
+1
+]
+],
+"hbo:2233": [
+[
+"pikni dem",
+17
+],
+[
+"pikni",
+7
+],
+[
+"siid",
+6
+],
+[
+"plaant taim",
+1
+]
+],
+"hbo:2236": [
+[
+"springkl",
+2
+],
+[
+"fling",
+1
+]
+],
+"hbo:2239": [
+[
+"ten",
+1
+]
+],
+"hbo:2244": [
+[
+"dem aid",
+1
+],
+[
+"mi aid",
+1
+]
+],
+"hbo:2249": [
+[
+"iebor",
+1
+]
+],
+"hbo:2250": [
+[
+"biit op biit op",
+1
+]
+],
+"hbo:2251": [
+[
+"biit out",
+1
+]
+],
+"hbo:2256": [
+[
+"ruop",
+1
+]
+],
+"hbo:2263": [
+[
+"og op",
+1
+]
+],
+"hbo:2275": [
+[
+"iibron",
+6
+]
+],
+"hbo:2280": [
+[
+"im get redi",
+1
+]
+],
+"hbo:2282": [
+[
+"big paati",
+1
+],
+[
+"paati",
+1
+]
+],
+"hbo:2287": [
+[
+"dem kyan kip paati",
+1
+]
+],
+"hbo:2290a": [
+[
+"kova",
+1
+]
+],
+"hbo:2296": [
+[
+"tai",
+1
+]
+],
+"hbo:2308": [
+[
+"dem tap",
+1
+],
+[
+"im tap",
+1
+],
+[
+"lef",
+1
+]
+],
+"hbo:2310": [
+[
+"ton bak pan",
+1
+]
+],
+"hbo:2315": [
+[
+"ruum",
+1
+]
+],
+"hbo:2319": [
+[
+"nyuu",
+2
+]
+],
+"hbo:2320": [
+[
+"mont",
+19
+]
+],
+"hbo:2332": [
+[
+"iiv",
+1
+]
+],
+"hbo:2340": [
+[
+"aivait piipl",
+1
+],
+[
+"aivait dem",
+1
+]
+],
+"hbo:2342a": [
+[
+"kot op",
+1
+]
+],
+"hbo:2344": [
+[
+"san",
+3
+]
+],
+"hbo:2346": [
+[
+"waal",
+3
+]
+],
+"hbo:2351": [
+[
+"outsaid",
+3
+],
+[
+"out",
+1
+]
+],
+"hbo:2388": [
+[
+"bi chrang",
+2
+],
+[
+"uol",
+1
+],
+[
+"bad bad",
+1
+],
+[
+"kech",
+1
+],
+[
+"ago mek aad",
+1
+],
+[
+"fried",
+1
+],
+[
+"dem uol",
+1
+],
+[
+"biit",
+1
+]
+],
+"hbo:2389": [
+[
+"chrang",
+3
+],
+[
+"loud",
+1
+],
+[
+"chrang muo",
+1
+],
+[
+"griet",
+1
+],
+[
+"bad bad",
+1
+]
+],
+"hbo:2390": [
+[
+"louda",
+1
+]
+],
+"hbo:2392": [
+[
+"chrang",
+1
+]
+],
+"hbo:2398": [
+[
+"mi sin",
+2
+],
+[
+"sin",
+2
+],
+[
+"du",
+1
+],
+[
+"mek du",
+1
+]
+],
+"hbo:2399": [
+[
+"rang",
+1
+]
+],
+"hbo:2401": [
+[
+"sin",
+2
+]
+],
+"hbo:2403": [
+[
+"sin",
+5
+],
+[
+"sin dem",
+1
+]
+],
+"hbo:2406": [
+[
+"wiit",
+1
+]
+],
+"hbo:2416": [
+[
+"laif",
+11
+],
+[
+"liv",
+2
+],
+[
+"alaiv",
+2
+],
+[
+"de alaiv",
+2
+],
+[
+"swier liv",
+2
+]
+],
+"hbo:2416a": [
+[
+"alaiv",
+7
+],
+[
+"liv",
+4
+],
+[
+"we liv",
+2
+],
+[
+"a laif",
+1
+],
+[
+"piipl liv",
+1
+],
+[
+"animal",
+1
+],
+[
+"sitn liv",
+1
+]
+],
+"hbo:2416c": [
+[
+"wail animal",
+5
+],
+[
+"animal",
+3
+],
+[
+"di wail animal dem",
+1
+],
+[
+"sitn we liv",
+1
+],
+[
+"animal dem",
+1
+]
+],
+"hbo:2421": [
+[
+"liv",
+2
+],
+[
+"kip alaiv",
+1
+],
+[
+"kuda liv",
+1
+],
+[
+"fi kip alaiv",
+1
+],
+[
+"staat fiil gud agen",
+1
+],
+[
+"unu mek liv",
+1
+],
+[
+"yu ago liv",
+1
+],
+[
+"kyan liv",
+1
+]
+],
+"hbo:2428": [
+[
+"aami",
+3
+],
+[
+"chrang",
+3
+],
+[
+"chrang suoja",
+1
+]
+],
+"hbo:2436": [
+[
+"sliip",
+1
+]
+],
+"hbo:2449": [
+[
+"mek wi tek advaantij",
+1
+]
+],
+"hbo:2450": [
+[
+"waiz man dem",
+1
+],
+[
+"waiz",
+1
+],
+[
+"nuo",
+1
+]
+],
+"hbo:2461": [
+[
+"milk",
+3
+]
+],
+"hbo:2470": [
+[
+"mek sofa",
+1
+]
+],
+"hbo:2472": [
+[
+"jriim",
+15
+],
+[
+"jriim dem",
+6
+]
+],
+"hbo:2474": [
+[
+"winda",
+1
+]
+],
+"hbo:2476": [
+[
+"luuz",
+1
+]
+],
+"hbo:2477": [
+[
+"iela",
+1
+]
+],
+"hbo:2483": [
+[
+"siknis",
+1
+]
+],
+"hbo:2490": [
+[
+"staat",
+3
+]
+],
+"hbo:2490a": [
+[
+"buor",
+1
+]
+],
+"hbo:2491": [
+[
+"ded",
+1
+]
+],
+"hbo:2492a": [
+[
+"mi jriim",
+3
+],
+[
+"av",
+1
+],
+[
+"im av",
+1
+],
+[
+"av jriim",
+1
+],
+[
+"mi av",
+1
+],
+[
+"im jriim",
+1
+]
+],
+"hbo:2498": [
+[
+"chienj",
+1
+]
+],
+"hbo:2502a": [
+[
+"suoja dem av wepan",
+1
+]
+],
+"hbo:2513a": [
+[
+"plies ier",
+1
+]
+],
+"hbo:2526": [
+[
+"am",
+3
+]
+],
+"hbo:2527": [
+[
+"iit",
+1
+]
+],
+"hbo:2530": [
+[
+"red yai",
+2
+],
+[
+"nais",
+1
+],
+[
+"gud",
+1
+]
+],
+"hbo:2530a": [
+[
+"bes",
+1
+]
+],
+"hbo:2534": [
+[
+"beks",
+1
+]
+],
+"hbo:2543": [
+[
+"dangki",
+5
+],
+[
+"dangki dem",
+1
+]
+],
+"hbo:2549": [
+[
+"fif",
+3
+]
+],
+"hbo:2550": [
+[
+"shi fiil sari",
+1
+],
+[
+"im did fiil sari",
+1
+]
+],
+"hbo:2555": [
+[
+"fait kil",
+1
+],
+[
+"rang",
+1
+],
+[
+"bad op nobadi",
+1
+]
+],
+"hbo:2557": [
+[
+"bred yiis",
+1
+]
+],
+"hbo:2560b": [
+[
+"shi rob op",
+1
+]
+],
+"hbo:2563b": [
+[
+"mod",
+1
+]
+],
+"hbo:2564": [
+[
+"pich",
+1
+]
+],
+"hbo:2568": [
+[
+"faiv",
+3
+],
+[
+"sevnti faiv",
+2
+],
+[
+"fiftiin",
+2
+],
+[
+"sevn",
+2
+],
+[
+"twenti tuu",
+1
+]
+],
+"hbo:2571": [
+[
+"redi fait",
+1
+]
+],
+"hbo:2572": [
+[
+"fifti",
+3
+],
+[
+"sevnti faiv",
+1
+]
+],
+"hbo:2573": [
+[
+"skin bag",
+3
+]
+],
+"hbo:2574": [
+[
+"iemat",
+1
+]
+],
+"hbo:2580": [
+[
+"api",
+6
+],
+[
+"wid",
+1
+]
+],
+"hbo:2583": [
+[
+"kyamp",
+3
+],
+[
+"dem set op kyamp",
+3
+],
+[
+"dem kyamp",
+2
+],
+[
+"set op kyamp",
+1
+],
+[
+"unu set op kyamp",
+1
+]
+],
+"hbo:2590": [
+[
+"dem put spais",
+1
+]
+],
+"hbo:2595": [
+[
+"spier",
+2
+]
+],
+"hbo:2603": [
+[
+"gud",
+2
+],
+[
+"yu fiil sari",
+1
+]
+],
+"hbo:2617": [
+[
+"lov",
+2
+],
+[
+"gud kain",
+1
+],
+[
+"gud",
+1
+]
+],
+"hbo:2623": [
+[
+"sorvant we aalwiez du wa yu se",
+1
+]
+],
+"hbo:2636": [
+[
+"fain likl ting",
+1
+]
+],
+"hbo:2637": [
+[
+"jrai op",
+2
+],
+[
+"did go dong",
+1
+]
+],
+"hbo:2649": [
+[
+"kwik",
+1
+]
+],
+"hbo:2654": [
+[
+"api",
+1
+],
+[
+"waahn",
+1
+]
+],
+"hbo:2656": [
+[
+"wa waahn",
+1
+]
+],
+"hbo:2658": [
+[
+"spai",
+1
+]
+],
+"hbo:2673": [
+[
+"im plit op",
+2
+],
+[
+"im plit",
+1
+]
+],
+"hbo:2676": [
+[
+"migl",
+1
+]
+],
+"hbo:2677": [
+[
+"migl",
+2
+]
+],
+"hbo:2689": [
+[
+"aan",
+1
+]
+],
+"hbo:2691": [
+[
+"yaad",
+1
+]
+],
+"hbo:2706": [
+[
+"laa",
+2
+],
+[
+"ruul dem",
+2
+]
+],
+"hbo:2708": [
+[
+"ruul dem",
+3
+],
+[
+"wie dem",
+2
+]
+],
+"hbo:2717": [
+[
+"did jrai op",
+1
+],
+[
+"did jrai",
+1
+]
+],
+"hbo:2719": [
+[
+"suod",
+16
+],
+[
+"kil suod",
+1
+]
+],
+"hbo:2722": [
+[
+"uorib",
+2
+]
+],
+"hbo:2724": [
+[
+"jrai lan",
+4
+]
+],
+"hbo:2729": [
+[
+"shiek",
+2
+],
+[
+"dem staat shiek",
+1
+]
+],
+"hbo:2730": [
+[
+"shiek",
+1
+]
+],
+"hbo:2734": [
+[
+"beks",
+5
+],
+[
+"get bad",
+3
+]
+],
+"hbo:2747": [
+[
+"sitn",
+1
+]
+],
+"hbo:2748": [
+[
+"uobiya man dem",
+4
+]
+],
+"hbo:2750": [
+[
+"beks",
+1
+]
+],
+"hbo:2758": [
+[
+"plou",
+1
+]
+],
+"hbo:2763": [
+[
+"mash op",
+1
+],
+[
+"im mash op",
+1
+]
+],
+"hbo:2771a": [
+[
+"ieran",
+3
+]
+],
+"hbo:2778": [
+[
+"yu disrispek",
+1
+]
+],
+"hbo:2779": [
+[
+"winta",
+1
+]
+],
+"hbo:2781": [
+[
+"shiem",
+1
+]
+],
+"hbo:2790a": [
+[
+"kip kwaiyat",
+1
+]
+],
+"hbo:2791": [
+[
+"neehn mek nobadi nuo",
+1
+]
+],
+"hbo:2803": [
+[
+"laad mek",
+1
+],
+[
+"wi tingk wot notn",
+1
+]
+],
+"hbo:2820": [
+[
+"yu uol bak",
+2
+]
+],
+"hbo:2821": [
+[
+"ton blak",
+1
+]
+],
+"hbo:2822": [
+[
+"daak",
+9
+]
+],
+"hbo:2850": [
+[
+"itait",
+3
+],
+[
+"itait piipl",
+1
+],
+[
+"itait dem",
+1
+]
+],
+"hbo:2859a": [
+[
+"faada in laa",
+1
+]
+],
+"hbo:2865": [
+[
+"mek bring dong",
+1
+]
+],
+"hbo:2876": [
+[
+"suoja dem",
+2
+],
+[
+"suoja dem gyaad",
+1
+],
+[
+"gyaad dem",
+1
+]
+],
+"hbo:2881": [
+[
+"dip",
+2
+],
+[
+"dip imself",
+1
+]
+],
+"hbo:2883": [
+[
+"go",
+1
+],
+[
+"singk dong",
+1
+]
+],
+"hbo:2885": [
+[
+"ring",
+1
+]
+],
+"hbo:2888": [
+[
+"tabat",
+1
+]
+],
+"hbo:2889": [
+[
+"kliin",
+2
+]
+],
+"hbo:2891": [
+[
+"get kliin",
+2
+],
+[
+"kliin",
+1
+]
+],
+"hbo:2896": [
+[
+"gud",
+17
+],
+[
+"it gud",
+6
+],
+[
+"beta",
+3
+],
+[
+"waahn",
+1
+],
+[
+"priti priti",
+1
+],
+[
+"gud gud",
+1
+],
+[
+"priti",
+1
+],
+[
+"gud kain",
+1
+]
+],
+"hbo:2896b": [
+[
+"gud",
+1
+]
+],
+"hbo:2904": [
+[
+"fling",
+1
+]
+],
+"hbo:2909": [
+[
+"aro",
+1
+]
+],
+"hbo:2912": [
+[
+"im grain",
+1
+]
+],
+"hbo:2916": [
+[
+"mod",
+2
+]
+],
+"hbo:2919": [
+[
+"juu",
+4
+],
+[
+"kuul waata",
+1
+]
+],
+"hbo:2932": [
+[
+"doti",
+1
+]
+],
+"hbo:2934": [
+[
+"aid",
+1
+]
+],
+"hbo:2945": [
+[
+"pikni dem",
+2
+],
+[
+"likl pikni dem",
+1
+]
+],
+"hbo:2962": [
+[
+"bifuo",
+5
+],
+[
+"neva yet",
+2
+]
+],
+"hbo:2963": [
+[
+"chuu tier op",
+1
+]
+],
+"hbo:2965": [
+[
+"nyuu",
+1
+]
+],
+"hbo:2967a": [
+[
+"mi",
+225
+],
+[
+"laad",
+5
+],
+[
+"wi",
+3
+],
+[
+"av",
+1
+],
+[
+"evriting",
+1
+],
+[
+"miself",
+1
+],
+[
+"gif",
+1
+],
+[
+"mi mi",
+1
+]
+],
+"hbo:2974": [
+[
+"grii",
+1
+],
+[
+"du",
+1
+]
+],
+"hbo:2975": [
+[
+"nail riva",
+7
+],
+[
+"riva",
+2
+],
+[
+"di nail riva",
+1
+],
+[
+"nail",
+1
+]
+],
+"hbo:2981": [
+[
+"gruo",
+1
+]
+],
+"hbo:2983": [
+[
+"jebusait piipl",
+1
+],
+[
+"jebusait dem",
+1
+]
+],
+"hbo:3001": [
+[
+"jrai op",
+1
+],
+[
+"did jrai op",
+1
+]
+],
+"hbo:3004": [
+[
+"jrai lan",
+4
+]
+],
+"hbo:3027": [
+[
+"an",
+70
+],
+[
+"an dem",
+3
+],
+[
+"powa",
+3
+],
+[
+"chuu",
+3
+],
+[
+"an dem an dem",
+1
+],
+[
+"mi",
+1
+],
+[
+"fram",
+1
+],
+[
+"sumadi els",
+1
+]
+],
+"hbo:3028": [
+[
+"an",
+1
+]
+],
+"hbo:3034": [
+[
+"gi tangks",
+1
+]
+],
+"hbo:3045": [
+[
+"nuo",
+16
+],
+[
+"mi nuo",
+7
+],
+[
+"dem nuo",
+2
+],
+[
+"shuo",
+2
+],
+[
+"ago nuo",
+2
+],
+[
+"unu ago nuo",
+2
+],
+[
+"im wori",
+1
+],
+[
+"av wori",
+1
+]
+],
+"hbo:3050": [
+[
+"di laad",
+1
+]
+],
+"hbo:3051": [
+[
+"kom",
+3
+],
+[
+"gi",
+1
+]
+],
+"hbo:3061": [
+[
+"juuda",
+1
+]
+],
+"hbo:3063": [
+[
+"juuda",
+14
+]
+],
+"hbo:3068": [
+[
+"di laad",
+298
+],
+[
+"laad",
+46
+]
+],
+"hbo:3069": [
+[
+"gad",
+5
+]
+],
+"hbo:3083": [
+[
+"jonatan",
+1
+]
+],
+"hbo:3091": [
+[
+"jashwa",
+26
+]
+],
+"hbo:3097": [
+[
+"juoab",
+1
+]
+],
+"hbo:3101": [
+[
+"juoash",
+3
+]
+],
+"hbo:3104": [
+[
+"ram",
+1
+]
+],
+"hbo:3117": [
+[
+"die",
+80
+],
+[
+"tide",
+18
+],
+[
+"taim",
+12
+],
+[
+"die dem",
+6
+],
+[
+"di die",
+2
+],
+[
+"ier",
+2
+],
+[
+"fos",
+2
+],
+[
+"laif",
+1
+]
+],
+"hbo:3119": [
+[
+"die",
+3
+],
+[
+"die taim",
+1
+]
+],
+"hbo:3123": [
+[
+"dov",
+5
+]
+],
+"hbo:3130": [
+[
+"juozif",
+59
+]
+],
+"hbo:3162a": [
+[
+"tugeda",
+4
+]
+],
+"hbo:3173": [
+[
+"wan dege dege bwai",
+3
+]
+],
+"hbo:3176": [
+[
+"nowa wiet",
+2
+]
+],
+"hbo:3196": [
+[
+"wain",
+2
+]
+],
+"hbo:3201": [
+[
+"kyan",
+2
+],
+[
+"kudn",
+2
+],
+[
+"yu kyan",
+1
+],
+[
+"dem kudn",
+1
+],
+[
+"dem kyan",
+1
+],
+[
+"shi kudn",
+1
+],
+[
+"wi kyan biit",
+1
+],
+[
+"wi kyaahn",
+1
+]
+],
+"hbo:3205": [
+[
+"av",
+6
+],
+[
+"shi av",
+4
+],
+[
+"baan",
+3
+],
+[
+"av pikni",
+2
+],
+[
+"ago av",
+2
+],
+[
+"a did faada",
+2
+],
+[
+"yu ago av",
+1
+],
+[
+"im ago bi faada",
+1
+]
+],
+"hbo:3206": [
+[
+"pikni",
+7
+],
+[
+"biebi",
+6
+],
+[
+"bwai",
+3
+],
+[
+"pikni dem",
+1
+],
+[
+"di biebi",
+1
+],
+[
+"yong man dem",
+1
+]
+],
+"hbo:3209": [
+[
+"baan",
+1
+]
+],
+"hbo:3211": [
+[
+"baan",
+1
+],
+[
+"pikni dem",
+1
+]
+],
+"hbo:3213": [
+[
+"baal out",
+1
+]
+],
+"hbo:3220": [
+[
+"sii",
+27
+],
+[
+"di sii dem",
+1
+],
+[
+"di sii",
+1
+]
+],
+"hbo:3225": [
+[
+"rait",
+2
+],
+[
+"rait an",
+1
+]
+],
+"hbo:3243": [
+[
+"nors",
+2
+],
+[
+"shi kyan nors",
+1
+]
+],
+"hbo:3243a": [
+[
+"uman nors",
+1
+],
+[
+"kyan nors",
+1
+]
+],
+"hbo:3245": [
+[
+"put dong foundieshan",
+2
+]
+],
+"hbo:3246": [
+[
+"staat",
+1
+]
+],
+"hbo:3254": [
+[
+"mi go",
+2
+],
+[
+"dem muor dan",
+2
+],
+[
+"im sen agen",
+1
+],
+[
+"shi",
+1
+],
+[
+"mek gi",
+1
+],
+[
+"wi jain",
+1
+],
+[
+"unu no muo",
+1
+],
+[
+"yu kom agen",
+1
+]
+],
+"hbo:3256": [
+[
+"biit",
+1
+],
+[
+"ago biit",
+1
+]
+],
+"hbo:3259": [
+[
+"gyada tugeda",
+1
+]
+],
+"hbo:3272": [
+[
+"man dem we tel im wa fi du",
+1
+]
+],
+"hbo:3282": [
+[
+"kaaz",
+3
+]
+],
+"hbo:3289": [
+[
+"tel",
+1
+],
+[
+"aks du",
+1
+]
+],
+"hbo:3289a": [
+[
+"kounsela",
+1
+]
+],
+"hbo:3290": [
+[
+"jiekob",
+44
+]
+],
+"hbo:3303": [
+[
+"luk",
+1
+],
+[
+"gud gud",
+1
+],
+[
+"luk gud",
+1
+],
+[
+"nais",
+1
+]
+],
+"hbo:3309": [
+[
+"jafaiya",
+1
+]
+],
+"hbo:3312": [
+[
+"jefuni",
+2
+]
+],
+"hbo:3315": [
+[
+"jiefet",
+2
+]
+],
+"hbo:3318": [
+[
+"kom out",
+11
+],
+[
+"go out",
+9
+],
+[
+"bring out",
+8
+],
+[
+"lef",
+4
+],
+[
+"kom",
+2
+],
+[
+"ago kom out",
+2
+],
+[
+"kyari",
+2
+],
+[
+"bier",
+1
+]
+],
+"hbo:3320": [
+[
+"tan op",
+1
+],
+[
+"tan op chrang",
+1
+],
+[
+"dem kom tan op",
+1
+]
+],
+"hbo:3322": [
+[
+"im put",
+1
+]
+],
+"hbo:3327": [
+[
+"aizak",
+36
+]
+],
+"hbo:3332": [
+[
+"im puor",
+1
+],
+[
+"dash",
+1
+]
+],
+"hbo:3335": [
+[
+"mek",
+1
+],
+[
+"im did mek",
+1
+]
+],
+"hbo:3336": [
+[
+"plan",
+1
+],
+[
+"evriting waahn",
+1
+]
+],
+"hbo:3351": [
+[
+"sitn liv",
+2
+]
+],
+"hbo:3364": [
+[
+"wiek op",
+1
+],
+[
+"afi wiek op",
+1
+]
+],
+"hbo:3372": [
+[
+"fried",
+14
+],
+[
+"im fried",
+3
+],
+[
+"mi fried",
+1
+],
+[
+"dem fried",
+1
+],
+[
+"fraitn",
+1
+],
+[
+"worship",
+1
+]
+],
+"hbo:3373": [
+[
+"fried",
+3
+]
+],
+"hbo:3379": [
+[
+"jerobuom",
+4
+]
+],
+"hbo:3381": [
+[
+"kom dong",
+8
+],
+[
+"kyari go dong",
+3
+],
+[
+"go dong",
+3
+],
+[
+"mek wi go dong",
+1
+],
+[
+"kyari",
+1
+],
+[
+"mi ago go dong",
+1
+],
+[
+"kom",
+1
+],
+[
+"mi kom dong",
+1
+]
+],
+"hbo:3383": [
+[
+"jaadn",
+10
+]
+],
+"hbo:3384": [
+[
+"shuut",
+1
+]
+],
+"hbo:3389": [
+[
+"jeruusilem",
+15
+]
+],
+"hbo:3390": [
+[
+"jeruusilem",
+1
+]
+],
+"hbo:3391": [
+[
+"mont",
+1
+]
+],
+"hbo:3394": [
+[
+"muun",
+3
+]
+],
+"hbo:3405": [
+[
+"jeriko",
+7
+]
+],
+"hbo:3407": [
+[
+"tent",
+1
+]
+],
+"hbo:3409": [
+[
+"tai",
+1
+]
+],
+"hbo:3412": [
+[
+"jaamut",
+2
+]
+],
+"hbo:3414a": [
+[
+"jerimaiya",
+4
+]
+],
+"hbo:3418": [
+[
+"griin",
+2
+]
+],
+"hbo:3423": [
+[
+"tek",
+4
+],
+[
+"ago get",
+3
+],
+[
+"get",
+1
+],
+[
+"ago tek",
+1
+],
+[
+"mash op",
+1
+],
+[
+"dem tek",
+1
+],
+[
+"ron out",
+1
+],
+[
+"dem tek uova",
+1
+]
+],
+"hbo:3426": [
+[
+"av",
+5
+],
+[
+"we",
+1
+],
+[
+"de",
+1
+]
+],
+"hbo:3427": [
+[
+"liv",
+17
+],
+[
+"sidong",
+7
+],
+[
+"stie",
+4
+],
+[
+"mek liv",
+3
+],
+[
+"piipl dem liv",
+3
+],
+[
+"de",
+2
+],
+[
+"dem stie",
+1
+],
+[
+"shi sidong",
+1
+]
+],
+"hbo:3444": [
+[
+"siev",
+2
+]
+],
+"hbo:3448": [
+[
+"jesi",
+2
+]
+],
+"hbo:3458": [
+[
+"ishmiel",
+6
+]
+],
+"hbo:3459": [
+[
+"ishmiel piipl dem",
+3
+],
+[
+"ishmiel piipl",
+1
+]
+],
+"hbo:3462": [
+[
+"im a sliip",
+1
+]
+],
+"hbo:3463": [
+[
+"sliip",
+1
+]
+],
+"hbo:3467": [
+[
+"siev",
+4
+],
+[
+"dem siev",
+1
+],
+[
+"im siev",
+1
+],
+[
+"ago siev",
+1
+],
+[
+"yu siev",
+1
+]
+],
+"hbo:3477": [
+[
+"rait",
+1
+]
+],
+"hbo:3477a": [
+[
+"jasha",
+1
+]
+],
+"hbo:3478": [
+[
+"izrel",
+171
+],
+[
+"izrel piipl dem",
+1
+],
+[
+"piipl izrel",
+1
+],
+[
+"izrel piipl",
+1
+]
+],
+"hbo:3498": [
+[
+"lef",
+3
+],
+[
+"unu lef",
+1
+],
+[
+"eni lef",
+1
+]
+],
+"hbo:3499": [
+[
+"res",
+2
+]
+],
+"hbo:3503": [
+[
+"jetro",
+1
+]
+],
+"hbo:3509a": [
+[
+"laik",
+29
+],
+[
+"jos",
+21
+],
+[
+"wen",
+13
+],
+[
+"jos laik",
+11
+],
+[
+"bout",
+3
+],
+[
+"kaaz",
+3
+],
+[
+"wa",
+2
+],
+[
+"fos",
+2
+]
+],
+"hbo:3509b": [
+[
+"yu",
+359
+],
+[
+"unu",
+4
+],
+[
+"evriting",
+2
+],
+[
+"yu yu",
+2
+],
+[
+"fi yu",
+2
+],
+[
+"mi",
+2
+],
+[
+"yuself",
+1
+],
+[
+"yu uon",
+1
+]
+],
+"hbo:3509c": [
+[
+"yu",
+20
+],
+[
+"unu",
+1
+]
+],
+"hbo:3509d": [
+[
+"kaaz",
+1
+]
+],
+"hbo:3509e": [
+[
+"yu",
+2
+]
+],
+"hbo:3513": [
+[
+"mek aada",
+1
+],
+[
+"aad",
+1
+],
+[
+"rispek",
+1
+],
+[
+"get aad",
+1
+],
+[
+"mek evi",
+1
+],
+[
+"ago mek rispek",
+1
+]
+],
+"hbo:3515": [
+[
+"sluo",
+2
+],
+[
+"nof nof",
+1
+],
+[
+"bad",
+1
+],
+[
+"nof",
+1
+],
+[
+"tik",
+1
+],
+[
+"evi",
+1
+]
+],
+"hbo:3517": [
+[
+"aad",
+1
+]
+],
+"hbo:3519": [
+[
+"brait brait lait",
+5
+]
+],
+"hbo:3532": [
+[
+"shiip dem",
+1
+],
+[
+"biebi shiip",
+1
+]
+],
+"hbo:3533": [
+[
+"tek kanchuol",
+1
+]
+],
+"hbo:3536": [
+[
+"faiya bon brik",
+1
+],
+[
+"big faiya plies",
+1
+]
+],
+"hbo:3537": [
+[
+"jaar",
+7
+],
+[
+"jaar dem",
+2
+]
+],
+"hbo:3541": [
+[
+"dis",
+11
+],
+[
+"dis a wa",
+2
+],
+[
+"a so",
+1
+],
+[
+"de",
+1
+],
+[
+"dis wie",
+1
+],
+[
+"dat wie",
+1
+]
+],
+"hbo:3543": [
+[
+"did wiik",
+1
+]
+],
+"hbo:3548": [
+[
+"priis dem",
+8
+],
+[
+"priis",
+5
+]
+],
+"hbo:3556": [
+[
+"staar dem",
+3
+],
+[
+"staar",
+1
+]
+],
+"hbo:3557": [
+[
+"gi fuud",
+1
+]
+],
+"hbo:3559": [
+[
+"mi mek tan chrang",
+2
+],
+[
+"don mek op main",
+1
+],
+[
+"dem redi",
+1
+],
+[
+"chrang",
+1
+],
+[
+"tan chrang",
+1
+],
+[
+"did mek op",
+1
+],
+[
+"mek chrang",
+1
+]
+],
+"hbo:3566": [
+[
+"sairos",
+4
+]
+],
+"hbo:3575a": [
+[
+"kuuta",
+1
+]
+],
+"hbo:3581": [
+[
+"powa",
+1
+]
+],
+"hbo:3588": [
+[
+"kaaz",
+108
+],
+[
+"se",
+45
+],
+[
+"wen",
+9
+],
+[
+"bot",
+7
+],
+[
+"iivn duo",
+2
+],
+[
+"ef",
+2
+],
+[
+"nuo",
+2
+],
+[
+"riili",
+1
+]
+],
+"hbo:3591": [
+[
+"spier",
+1
+]
+],
+"hbo:3595": [
+[
+"dish",
+1
+]
+],
+"hbo:3602": [
+[
+"dis ou",
+1
+]
+],
+"hbo:3605": [
+[
+"aal",
+226
+],
+[
+"evri",
+39
+],
+[
+"evriting",
+26
+],
+[
+"uol",
+16
+],
+[
+"no",
+4
+],
+[
+"notn",
+3
+],
+[
+"eni",
+3
+],
+[
+"evribadi",
+3
+]
+],
+"hbo:3612": [
+[
+"kieleb",
+3
+]
+],
+"hbo:3615": [
+[
+"don",
+5
+],
+[
+"did don",
+2
+],
+[
+"finish",
+2
+],
+[
+"did don mek",
+1
+],
+[
+"ago mash op",
+1
+],
+[
+"mek kom chuu",
+1
+]
+],
+"hbo:3617": [
+[
+"aal",
+1
+]
+],
+"hbo:3627": [
+[
+"tingz",
+4
+],
+[
+"tingz dem",
+2
+],
+[
+"wepan dem",
+2
+],
+[
+"tingz fait",
+1
+],
+[
+"bag dem",
+1
+],
+[
+"bag",
+1
+]
+],
+"hbo:3641b": [
+[
+"unu",
+108
+],
+[
+"unuself",
+2
+],
+[
+"breda",
+1
+],
+[
+"unu self",
+1
+]
+],
+"hbo:3644": [
+[
+"laik",
+5
+],
+[
+"so",
+1
+]
+],
+"hbo:3651": [
+[
+"so",
+21
+],
+[
+"dat",
+3
+],
+[
+"a dat mek",
+2
+],
+[
+"muor",
+2
+],
+[
+"jos",
+2
+],
+[
+"so moch",
+2
+],
+[
+"it so",
+1
+]
+],
+"hbo:3651a": [
+[
+"anis",
+2
+]
+],
+"hbo:3653": [
+[
+"sitn tan",
+1
+]
+],
+"hbo:3653a": [
+[
+"wok",
+1
+]
+],
+"hbo:3654": [
+[
+"likl likl flai",
+2
+]
+],
+"hbo:3654b": [
+[
+"likl likl flai",
+1
+]
+],
+"hbo:3667": [
+[
+"kienan",
+12
+]
+],
+"hbo:3669": [
+[
+"kienan piipl",
+3
+],
+[
+"kienanait dem",
+2
+]
+],
+"hbo:3671": [
+[
+"we av wing",
+1
+],
+[
+"wing",
+1
+]
+],
+"hbo:3678": [
+[
+"chuon",
+7
+]
+],
+"hbo:3680": [
+[
+"kova",
+4
+],
+[
+"kova op",
+1
+],
+[
+"dem kova",
+1
+]
+],
+"hbo:3699": [
+[
+"unu shier",
+1
+]
+],
+"hbo:3701": [
+[
+"moni",
+6
+],
+[
+"silva",
+5
+]
+],
+"hbo:3707": [
+[
+"dem mek beks",
+1
+],
+[
+"mek beks",
+1
+]
+],
+"hbo:3709": [
+[
+"an",
+2
+],
+[
+"fut",
+1
+]
+],
+"hbo:3713a": [
+[
+"laik ais",
+1
+]
+],
+"hbo:3716": [
+[
+"kefaira",
+1
+]
+],
+"hbo:3722": [
+[
+"kova",
+1
+]
+],
+"hbo:3724a": [
+[
+"pich",
+1
+]
+],
+"hbo:3727": [
+[
+"kova",
+1
+]
+],
+"hbo:3742": [
+[
+"cherobim dem",
+1
+]
+],
+"hbo:3760a": [
+[
+"kaamel",
+1
+]
+],
+"hbo:3767": [
+[
+"fut dem",
+1
+]
+],
+"hbo:3772": [
+[
+"mek",
+7
+],
+[
+"mi ago mek",
+2
+],
+[
+"ago kil out",
+1
+],
+[
+"yu mek",
+1
+],
+[
+"kot aaf",
+1
+],
+[
+"im mek",
+1
+],
+[
+"dem mek",
+1
+],
+[
+"av",
+1
+]
+],
+"hbo:3778": [
+[
+"kaldiya",
+1
+]
+],
+"hbo:3789": [
+[
+"rait dong",
+2
+],
+[
+"rait rait",
+1
+],
+[
+"yu rait",
+1
+],
+[
+"mi ago rait",
+1
+],
+[
+"im rait",
+1
+],
+[
+"mi ago rait dong",
+1
+]
+],
+"hbo:3794": [
+[
+"saipros",
+1
+]
+],
+"hbo:3801": [
+[
+"kuot",
+8
+],
+[
+"kluoz",
+1
+]
+],
+"hbo:3807a": [
+[
+"fi",
+209
+],
+[
+"tu",
+109
+],
+[
+"infronta",
+41
+],
+[
+"se",
+22
+],
+[
+"a",
+22
+],
+[
+"dem",
+18
+],
+[
+"mi",
+16
+],
+[
+"im",
+14
+]
+],
+"hbo:3807b": [
+[
+"kaaz",
+1
+],
+[
+"fi",
+1
+]
+],
+"hbo:3807z": [
+[
+"dem",
+1
+]
+],
+"hbo:3808": [
+[
+"neva",
+65
+],
+[
+"no",
+56
+],
+[
+"naa",
+34
+],
+[
+"kudn",
+5
+],
+[
+"naa go",
+5
+],
+[
+"no fi",
+4
+],
+[
+"notn naa",
+2
+],
+[
+"neva no",
+2
+]
+],
+"hbo:3812": [
+[
+"liiya",
+1
+]
+],
+"hbo:3816": [
+[
+"piipl",
+1
+],
+[
+"wan piipl",
+1
+],
+[
+"ada",
+1
+],
+[
+"nieshan dem",
+1
+]
+],
+"hbo:3820": [
+[
+"aat",
+14
+],
+[
+"wok gud",
+1
+]
+],
+"hbo:3824": [
+[
+"aat",
+10
+],
+[
+"main",
+2
+]
+],
+"hbo:3827": [
+[
+"faiya",
+1
+]
+],
+"hbo:3837": [
+[
+"lieban",
+4
+]
+],
+"hbo:3843": [
+[
+"brik",
+1
+]
+],
+"hbo:3847": [
+[
+"im kluoz",
+1
+],
+[
+"shi put aan",
+1
+],
+[
+"shi put",
+1
+],
+[
+"im put aan",
+1
+],
+[
+"iina kluoz",
+1
+]
+],
+"hbo:3858": [
+[
+"faiya",
+1
+]
+],
+"hbo:3863": [
+[
+"wish",
+2
+]
+],
+"hbo:3865": [
+[
+"lod",
+1
+]
+],
+"hbo:3871": [
+[
+"stuon dem",
+4
+],
+[
+"stuon",
+3
+]
+],
+"hbo:3876": [
+[
+"lat",
+2
+]
+],
+"hbo:3878": [
+[
+"liivai",
+2
+]
+],
+"hbo:3881": [
+[
+"liivai",
+1
+],
+[
+"man dem fram liivai fambili",
+1
+]
+],
+"hbo:3885": [
+[
+"grombl",
+6
+],
+[
+"unu grombl",
+1
+]
+],
+"hbo:3885a": [
+[
+"aal nait",
+1
+]
+],
+"hbo:3887c": [
+[
+"tel",
+1
+]
+],
+"hbo:3897": [
+[
+"lik op",
+1
+]
+],
+"hbo:3898": [
+[
+"fait",
+7
+],
+[
+"ago fait",
+1
+],
+[
+"dem fait",
+1
+]
+],
+"hbo:3899": [
+[
+"bred",
+12
+],
+[
+"fuud",
+4
+],
+[
+"nyam op bred",
+1
+]
+],
+"hbo:3905": [
+[
+"chriit",
+1
+],
+[
+"piipl dem pres dong",
+1
+]
+],
+"hbo:3906": [
+[
+"wikid",
+1
+]
+],
+"hbo:3910": [
+[
+"mor",
+2
+]
+],
+"hbo:3915": [
+[
+"nait",
+24
+],
+[
+"tinait",
+1
+]
+],
+"hbo:3920": [
+[
+"tek",
+2
+],
+[
+"dem tek",
+1
+]
+],
+"hbo:3923": [
+[
+"liekish",
+2
+]
+],
+"hbo:3925": [
+[
+"tiich",
+2
+]
+],
+"hbo:3931": [
+[
+"laaf aafa",
+1
+]
+],
+"hbo:3938": [
+[
+"gi fi nyam",
+1
+]
+],
+"hbo:3940": [
+[
+"taach",
+1
+],
+[
+"taach dem",
+1
+]
+],
+"hbo:3947": [
+[
+"tek",
+38
+],
+[
+"im tek",
+14
+],
+[
+"dem tek",
+9
+],
+[
+"marid",
+3
+],
+[
+"get",
+3
+],
+[
+"im did tek",
+1
+],
+[
+"shi tek",
+1
+],
+[
+"im kyari",
+1
+]
+],
+"hbo:3950": [
+[
+"gyada",
+2
+],
+[
+"dem gyada",
+2
+]
+],
+"hbo:3952": [
+[
+"lik op",
+1
+]
+],
+"hbo:3956": [
+[
+"tong",
+1
+]
+],
+"hbo:3963a": [
+[
+"dem",
+282
+],
+[
+"demself",
+3
+],
+[
+"piipl",
+2
+],
+[
+"difrant difrant",
+1
+],
+[
+"staat",
+1
+],
+[
+"im",
+1
+],
+[
+"suoja dem",
+1
+],
+[
+"piipl dem",
+1
+]
+],
+"hbo:3966": [
+[
+"bad",
+6
+],
+[
+"bad bad",
+6
+],
+[
+"nof nof",
+3
+],
+[
+"big",
+2
+],
+[
+"nof",
+2
+],
+[
+"wel",
+1
+],
+[
+"bita",
+1
+],
+[
+"loud",
+1
+]
+],
+"hbo:3967": [
+[
+"onjrid",
+13
+],
+[
+"wan onjrid",
+6
+],
+[
+"faati chrii",
+1
+]
+],
+"hbo:3972": [
+[
+"notn",
+2
+]
+],
+"hbo:3974": [
+[
+"lait",
+5
+],
+[
+"lait dem",
+1
+],
+[
+"shain",
+1
+]
+],
+"hbo:3978": [
+[
+"nyam",
+2
+],
+[
+"fuud",
+1
+]
+],
+"hbo:3979": [
+[
+"naif",
+2
+]
+],
+"hbo:3985": [
+[
+"im neva waahn",
+2
+]
+],
+"hbo:3986": [
+[
+"no waahn",
+1
+]
+],
+"hbo:3988": [
+[
+"dem ton bak",
+2
+],
+[
+"ton bak",
+1
+]
+],
+"hbo:3999": [
+[
+"flod",
+6
+]
+],
+"hbo:4013": [
+[
+"waal",
+1
+]
+],
+"hbo:4024": [
+[
+"migdol",
+1
+]
+],
+"hbo:4026": [
+[
+"towa",
+2
+]
+],
+"hbo:4033": [
+[
+"liv chrienja",
+1
+]
+],
+"hbo:4042": [
+[
+"put",
+1
+]
+],
+"hbo:4043": [
+[
+"shiil",
+1
+]
+],
+"hbo:4057": [
+[
+"dezot",
+22
+],
+[
+"di dezot",
+9
+]
+],
+"hbo:4060": [
+[
+"big big",
+1
+]
+],
+"hbo:4069": [
+[
+"wai",
+1
+],
+[
+"wa mek",
+1
+]
+],
+"hbo:4074": [
+[
+"miid dem",
+1
+]
+],
+"hbo:4080": [
+[
+"midiyan",
+11
+]
+],
+"hbo:4084": [
+[
+"midiyan",
+1
+]
+],
+"hbo:4100": [
+[
+"wa",
+22
+],
+[
+"wai",
+8
+],
+[
+"a wa",
+1
+],
+[
+"wa rang",
+1
+],
+[
+"wa mek",
+1
+],
+[
+"notn",
+1
+],
+[
+"wa kaina",
+1
+],
+[
+"ou",
+1
+]
+],
+"hbo:4116": [
+[
+"ago suun",
+1
+],
+[
+"ori op",
+1
+],
+[
+"kwik",
+1
+]
+],
+"hbo:4118": [
+[
+"kwik kwik",
+1
+],
+[
+"kwik",
+1
+]
+],
+"hbo:4120": [
+[
+"kwik",
+1
+]
+],
+"hbo:4124": [
+[
+"muoab",
+5
+]
+],
+"hbo:4127": [
+[
+"shiek",
+1
+]
+],
+"hbo:4135": [
+[
+"sorkomsaiz",
+3
+],
+[
+"mos sorkomsaiz",
+1
+],
+[
+"get sorkomsaiz",
+1
+]
+],
+"hbo:4136": [
+[
+"infronta",
+1
+]
+],
+"hbo:4138": [
+[
+"fambili",
+2
+]
+],
+"hbo:4148": [
+[
+"get ponish",
+1
+]
+],
+"hbo:4150": [
+[
+"miit",
+3
+],
+[
+"siem taim",
+2
+],
+[
+"siizn dem",
+1
+]
+],
+"hbo:4155": [
+[
+"daak",
+1
+]
+],
+"hbo:4159": [
+[
+"mirikl dem",
+2
+],
+[
+"mirikl",
+1
+]
+],
+"hbo:4164": [
+[
+"chobl",
+1
+]
+],
+"hbo:4170": [
+[
+"chrap",
+1
+]
+],
+"hbo:4172": [
+[
+"tingz mek fried",
+1
+]
+],
+"hbo:4174": [
+[
+"ruod dong",
+1
+]
+],
+"hbo:4176": [
+[
+"muorie",
+1
+]
+],
+"hbo:4179": [
+[
+"moraiya",
+1
+]
+],
+"hbo:4185": [
+[
+"lef",
+2
+]
+],
+"hbo:4186": [
+[
+"plies dem liv",
+1
+]
+],
+"hbo:4191": [
+[
+"ded",
+25
+],
+[
+"kil",
+5
+],
+[
+"mi ded",
+2
+],
+[
+"ago ded",
+2
+],
+[
+"ago ded fi shuor",
+1
+],
+[
+"unu ago ded",
+1
+],
+[
+"go ded",
+1
+],
+[
+"im ded",
+1
+]
+],
+"hbo:4194": [
+[
+"ded",
+4
+],
+[
+"det",
+1
+]
+],
+"hbo:4196": [
+[
+"alta",
+18
+],
+[
+"di alta",
+1
+]
+],
+"hbo:4201": [
+[
+"said duor",
+1
+]
+],
+"hbo:4229": [
+[
+"mi ago waip out",
+2
+],
+[
+"im waip out",
+1
+],
+[
+"dem get waip out",
+1
+],
+[
+"tek out",
+1
+],
+[
+"mi ago tek out",
+1
+]
+],
+"hbo:4236": [
+[
+"vijan",
+1
+]
+],
+"hbo:4241": [
+[
+"siev laif",
+1
+],
+[
+"notn nyam",
+1
+]
+],
+"hbo:4246": [
+[
+"daans",
+3
+]
+],
+"hbo:4264": [
+[
+"kyamp",
+19
+],
+[
+"aami",
+2
+],
+[
+"gruup",
+1
+],
+[
+"piipl dem",
+1
+]
+],
+"hbo:4266": [
+[
+"mahanaim",
+1
+]
+],
+"hbo:4279": [
+[
+"tumaro",
+2
+]
+],
+"hbo:4283": [
+[
+"neks die",
+2
+],
+[
+"neks maanin",
+1
+]
+],
+"hbo:4284": [
+[
+"tingk",
+1
+]
+],
+"hbo:4294": [
+[
+"waakn tik",
+11
+],
+[
+"chraib",
+1
+]
+],
+"hbo:4296": [
+[
+"bed",
+1
+]
+],
+"hbo:4303": [
+[
+"swiit fuud",
+1
+]
+],
+"hbo:4305": [
+[
+"sen rien",
+1
+],
+[
+"ago mek rien",
+1
+],
+[
+"mek jrap",
+1
+],
+[
+"ago mek rien dong",
+1
+]
+],
+"hbo:4306": [
+[
+"rien",
+2
+]
+],
+"hbo:4307": [
+[
+"gyaad dem",
+1
+]
+],
+"hbo:4310": [
+[
+"uu",
+4
+],
+[
+"enibadi",
+4
+],
+[
+"a uu",
+1
+],
+[
+"wish",
+1
+],
+[
+"wa",
+1
+]
+],
+"hbo:4315": [
+[
+"bes",
+1
+]
+],
+"hbo:4325": [
+[
+"waata",
+56
+],
+[
+"di waata",
+4
+]
+],
+"hbo:4327": [
+[
+"kaina",
+14
+]
+],
+"hbo:4341": [
+[
+"sofa",
+1
+],
+[
+"sofa nof pien",
+1
+]
+],
+"hbo:4345": [
+[
+"net",
+1
+]
+],
+"hbo:4347": [
+[
+"kil",
+1
+]
+],
+"hbo:4372": [
+[
+"kova",
+2
+]
+],
+"hbo:4373": [
+[
+"moch",
+1
+]
+],
+"hbo:4376": [
+[
+"sel",
+3
+],
+[
+"unu sel",
+2
+],
+[
+"mek wi sel",
+1
+],
+[
+"im sel",
+1
+]
+],
+"hbo:4385": [
+[
+"rait dong",
+1
+]
+],
+"hbo:4390": [
+[
+"ful op",
+12
+],
+[
+"ago ful op",
+2
+],
+[
+"ful",
+1
+],
+[
+"kom",
+1
+],
+[
+"finish",
+1
+],
+[
+"im finish",
+1
+],
+[
+"don",
+1
+]
+],
+"hbo:4392": [
+[
+"ful",
+2
+]
+],
+"hbo:4393": [
+[
+"ful",
+2
+]
+],
+"hbo:4397": [
+[
+"ienjel",
+9
+],
+[
+"mesinja",
+4
+],
+[
+"mesinja dem",
+3
+],
+[
+"ienjel dem",
+1
+]
+],
+"hbo:4399": [
+[
+"wok",
+7
+]
+],
+"hbo:4410": [
+[
+"kindom",
+2
+]
+],
+"hbo:4411": [
+[
+"tap nait",
+1
+]
+],
+"hbo:4417": [
+[
+"saalt",
+1
+]
+],
+"hbo:4421": [
+[
+"waar",
+3
+],
+[
+"fait",
+2
+],
+[
+"suoja",
+2
+]
+],
+"hbo:4422": [
+[
+"get we",
+1
+]
+],
+"hbo:4427": [
+[
+"ruul",
+3
+],
+[
+"bi king",
+2
+],
+[
+"yu ago bi king",
+1
+],
+[
+"ago ruul",
+1
+],
+[
+"mek king",
+1
+],
+[
+"ton king",
+1
+],
+[
+"king",
+1
+]
+],
+"hbo:4428": [
+[
+"king",
+57
+],
+[
+"king dem",
+11
+],
+[
+"di king",
+2
+]
+],
+"hbo:4430": [
+[
+"king",
+1
+]
+],
+"hbo:4435": [
+[
+"milka",
+1
+]
+],
+"hbo:4438": [
+[
+"kindom",
+1
+]
+],
+"hbo:4441a": [
+[
+"malkaiya",
+1
+]
+],
+"hbo:4442": [
+[
+"melkizedek",
+1
+]
+],
+"hbo:4444": [
+[
+"malkishuua",
+1
+]
+],
+"hbo:4467": [
+[
+"kindom",
+6
+],
+[
+"kindom dem",
+2
+],
+[
+"king",
+1
+]
+],
+"hbo:4475": [
+[
+"ruul",
+2
+]
+],
+"hbo:4478a": [
+[
+"wa",
+1
+]
+],
+"hbo:4480": [
+[
+"fram",
+169
+],
+[
+"a",
+39
+],
+[
+"som",
+13
+],
+[
+"dan",
+11
+],
+[
+"out",
+11
+],
+[
+"aaf",
+10
+],
+[
+"sieka",
+9
+],
+[
+"out a",
+8
+]
+],
+"hbo:4494": [
+[
+"plies res",
+1
+]
+],
+"hbo:4496": [
+[
+"plies res",
+1
+]
+],
+"hbo:4501": [
+[
+"lampstan",
+1
+]
+],
+"hbo:4503": [
+[
+"gif",
+4
+],
+[
+"iivnin sakrifais",
+2
+]
+],
+"hbo:4513": [
+[
+"neva mek",
+1
+]
+],
+"hbo:4519": [
+[
+"manase",
+2
+]
+],
+"hbo:4522": [
+[
+"fuos wok",
+2
+]
+],
+"hbo:4539": [
+[
+"de kova",
+1
+],
+[
+"kortn",
+1
+]
+],
+"hbo:4541": [
+[
+"mek guol melt",
+1
+],
+[
+"guol melt",
+1
+]
+],
+"hbo:4543": [
+[
+"kip sitn dem",
+1
+]
+],
+"hbo:4550": [
+[
+"chravl plies plies",
+1
+],
+[
+"plies plies",
+1
+]
+],
+"hbo:4554": [
+[
+"fuud",
+1
+]
+],
+"hbo:4557": [
+[
+"kount",
+2
+]
+],
+"hbo:4564": [
+[
+"ton we",
+1
+]
+],
+"hbo:4578": [
+[
+"badi",
+2
+],
+[
+"iina",
+1
+]
+],
+"hbo:4580": [
+[
+"bred",
+1
+]
+],
+"hbo:4583": [
+[
+"plies liv",
+1
+]
+],
+"hbo:4591": [
+[
+"tuu likl",
+1
+],
+[
+"les",
+1
+]
+],
+"hbo:4592": [
+[
+"likl",
+5
+]
+],
+"hbo:4601": [
+[
+"mieka",
+1
+]
+],
+"hbo:4605": [
+[
+"tap",
+2
+],
+[
+"op",
+2
+],
+[
+"ai",
+1
+],
+[
+"op so",
+1
+],
+[
+"uova",
+1
+],
+[
+"afta",
+1
+]
+],
+"hbo:4608": [
+[
+"go op",
+1
+]
+],
+"hbo:4609": [
+[
+"chrip",
+1
+]
+],
+"hbo:4611": [
+[
+"tingz",
+1
+]
+],
+"hbo:4616": [
+[
+"sieka",
+3
+],
+[
+"so",
+2
+],
+[
+"so dat",
+1
+]
+],
+"hbo:4634": [
+[
+"aami dem",
+1
+],
+[
+"plies lain op",
+1
+]
+],
+"hbo:4639": [
+[
+"wok",
+2
+],
+[
+"wa",
+1
+]
+],
+"hbo:4643": [
+[
+"ten",
+1
+]
+],
+"hbo:4656": [
+[
+"wikid faalz gad",
+1
+],
+[
+"faalz gad",
+1
+]
+],
+"hbo:4672": [
+[
+"api",
+5
+],
+[
+"fain",
+3
+],
+[
+"dem fain",
+1
+],
+[
+"im fain",
+1
+],
+[
+"wi fain",
+1
+],
+[
+"ago kom",
+1
+],
+[
+"kyan",
+1
+]
+],
+"hbo:4680": [
+[
+"im krosh out",
+1
+]
+],
+"hbo:4682": [
+[
+"bred no no yiis",
+1
+]
+],
+"hbo:4687": [
+[
+"laa dem",
+3
+],
+[
+"laa",
+1
+],
+[
+"tel",
+1
+],
+[
+"wa se",
+1
+],
+[
+"wa se du",
+1
+],
+[
+"wa se fi du",
+1
+]
+],
+"hbo:4696": [
+[
+"farid",
+2
+]
+],
+"hbo:4700": [
+[
+"metal pan",
+1
+]
+],
+"hbo:4713": [
+[
+"iijip",
+5
+],
+[
+"iijip man",
+3
+]
+],
+"hbo:4714": [
+[
+"iijip",
+94
+],
+[
+"iijip piipl dem",
+27
+],
+[
+"a iijip",
+2
+],
+[
+"di iijip piipl dem",
+1
+]
+],
+"hbo:4719": [
+[
+"makiida",
+1
+]
+],
+"hbo:4720": [
+[
+"uoli plies",
+1
+]
+],
+"hbo:4723a": [
+[
+"we gyada tugeda",
+1
+]
+],
+"hbo:4725": [
+[
+"plies",
+11
+],
+[
+"di plies",
+1
+],
+[
+"yaad",
+1
+]
+],
+"hbo:4731": [
+[
+"waakn tik",
+1
+]
+],
+"hbo:4735": [
+[
+"animal dem",
+6
+],
+[
+"animal",
+1
+]
+],
+"hbo:4736": [
+[
+"bai",
+1
+]
+],
+"hbo:4751": [
+[
+"bita",
+1
+]
+],
+"hbo:4758": [
+[
+"luk",
+2
+],
+[
+"sitn",
+1
+],
+[
+"priti",
+1
+]
+],
+"hbo:4766": [
+[
+"ago gruo gruo",
+1
+]
+],
+"hbo:4775": [
+[
+"tan op",
+1
+],
+[
+"ton gens",
+1
+]
+],
+"hbo:4784": [
+[
+"unu neva du",
+1
+]
+],
+"hbo:4792": [
+[
+"miirom",
+1
+]
+],
+"hbo:4808": [
+[
+"aagyu",
+1
+]
+],
+"hbo:4809": [
+[
+"meriba",
+1
+]
+],
+"hbo:4813": [
+[
+"miriyam",
+2
+]
+],
+"hbo:4818": [
+[
+"bogi",
+3
+],
+[
+"bogi dem",
+2
+]
+],
+"hbo:4820": [
+[
+"chrik",
+1
+],
+[
+"chrai chrik",
+1
+]
+],
+"hbo:4832": [
+[
+"mek beta",
+1
+]
+],
+"hbo:4843": [
+[
+"dem mek bita bita",
+1
+]
+],
+"hbo:4844": [
+[
+"bita liif",
+1
+]
+],
+"hbo:4853a": [
+[
+"mesij",
+1
+]
+],
+"hbo:4863": [
+[
+"bies dem",
+1
+]
+],
+"hbo:4871": [
+[
+"mi pul",
+1
+]
+],
+"hbo:4872": [
+[
+"muoziz",
+113
+],
+[
+"muoziz muoziz",
+1
+]
+],
+"hbo:4886": [
+[
+"anaint",
+4
+],
+[
+"dem anaint",
+1
+]
+],
+"hbo:4888": [
+[
+"anaint",
+1
+]
+],
+"hbo:4889": [
+[
+"kil",
+1
+]
+],
+"hbo:4900": [
+[
+"dem dig",
+1
+]
+],
+"hbo:4904": [
+[
+"sliip",
+1
+],
+[
+"bed",
+1
+]
+],
+"hbo:4908": [
+[
+"tent worship",
+5
+]
+],
+"hbo:4910": [
+[
+"ruul",
+4
+],
+[
+"ago ruul",
+2
+],
+[
+"in chaaj",
+1
+],
+[
+"yu ago ruul",
+1
+],
+[
+"ruula",
+1
+]
+],
+"hbo:4924b": [
+[
+"bes",
+1
+]
+],
+"hbo:4929": [
+[
+"prizn",
+3
+]
+],
+"hbo:4931": [
+[
+"kip",
+1
+],
+[
+"tel",
+1
+]
+],
+"hbo:4932": [
+[
+"tuu taim",
+2
+],
+[
+"nomba tuu",
+1
+]
+],
+"hbo:4940": [
+[
+"kaina",
+1
+],
+[
+"fambili dem",
+1
+],
+[
+"fambili",
+1
+]
+],
+"hbo:4941": [
+[
+"laa dem",
+2
+],
+[
+"jojment dem",
+1
+],
+[
+"wie",
+1
+],
+[
+"ruul",
+1
+],
+[
+"ou chriit",
+1
+],
+[
+"fier",
+1
+],
+[
+"yuus du",
+1
+],
+[
+"jostis",
+1
+]
+],
+"hbo:4943": [
+[
+"ago get",
+1
+]
+],
+"hbo:4945": [
+[
+"wain king",
+1
+]
+],
+"hbo:4947": [
+[
+"tap duor",
+1
+]
+],
+"hbo:4948": [
+[
+"mek op",
+1
+]
+],
+"hbo:4951": [
+[
+"govament",
+2
+]
+],
+"hbo:4959": [
+[
+"fiil",
+1
+],
+[
+"kyan fiil",
+1
+]
+],
+"hbo:4960": [
+[
+"paati",
+1
+]
+],
+"hbo:4970": [
+[
+"ou lang",
+2
+]
+],
+"hbo:4975": [
+[
+"badi",
+1
+],
+[
+"belt",
+1
+]
+],
+"hbo:4993b": [
+[
+"ded",
+1
+],
+[
+"unu ded",
+1
+],
+[
+"dem",
+1
+],
+[
+"kwaiyat",
+1
+],
+[
+"ago ded",
+1
+],
+[
+"lidong",
+1
+],
+[
+"sorv",
+1
+],
+[
+"fait",
+1
+]
+],
+"hbo:4994": [
+[
+"du",
+12
+],
+[
+"nou",
+5
+],
+[
+"beg",
+3
+],
+[
+"ef",
+1
+],
+[
+"ya nou",
+1
+]
+],
+"hbo:4995": [
+[
+"ruo",
+1
+]
+],
+"hbo:4997": [
+[
+"bakl",
+1
+]
+],
+"hbo:5002": [
+[
+"se",
+6
+]
+],
+"hbo:5003": [
+[
+"sliip",
+1
+]
+],
+"hbo:5006": [
+[
+"ago disrispek",
+1
+],
+[
+"disrispek",
+1
+]
+],
+"hbo:5009": [
+[
+"gruon",
+3
+]
+],
+"hbo:5012": [
+[
+"dem kip aan ron mout prafit",
+1
+]
+],
+"hbo:5015b": [
+[
+"niibo",
+1
+]
+],
+"hbo:5018": [
+[
+"nebuzaradan",
+1
+]
+],
+"hbo:5019": [
+[
+"nebukadneza",
+1
+]
+],
+"hbo:5027": [
+[
+"luk op",
+1
+],
+[
+"luk",
+1
+]
+],
+"hbo:5028": [
+[
+"niibat",
+1
+]
+],
+"hbo:5030": [
+[
+"prafit",
+8
+],
+[
+"prafit dem",
+4
+]
+],
+"hbo:5031": [
+[
+"prafit uman",
+1
+]
+],
+"hbo:5045": [
+[
+"negev",
+1
+]
+],
+"hbo:5046": [
+[
+"tel",
+3
+],
+[
+"dem tel",
+2
+],
+[
+"im tel",
+1
+],
+[
+"eksplien",
+1
+],
+[
+"shuo",
+1
+],
+[
+"mi tel",
+1
+],
+[
+"unu tel",
+1
+],
+[
+"wod",
+1
+]
+],
+"hbo:5048": [
+[
+"infronta",
+3
+],
+[
+"fit",
+1
+],
+[
+"de",
+1
+],
+[
+"chriet",
+1
+]
+],
+"hbo:5050": [
+[
+"shain",
+1
+]
+],
+"hbo:5057": [
+[
+"liida",
+1
+],
+[
+"ruula",
+1
+]
+],
+"hbo:5060": [
+[
+"toch",
+1
+]
+],
+"hbo:5061": [
+[
+"ponishment",
+1
+]
+],
+"hbo:5062": [
+[
+"ago sen ponish",
+1
+],
+[
+"kil",
+1
+],
+[
+"go biit",
+1
+]
+],
+"hbo:5065": [
+[
+"baas dem",
+2
+]
+],
+"hbo:5066": [
+[
+"go op",
+2
+],
+[
+"go kom",
+1
+],
+[
+"im go kom nier",
+1
+],
+[
+"kom nier",
+1
+],
+[
+"dem kom nier",
+1
+],
+[
+"dem bring",
+1
+],
+[
+"go op kluos",
+1
+]
+],
+"hbo:5067": [
+[
+"iip",
+1
+]
+],
+"hbo:5068": [
+[
+"mek waahn gi",
+1
+]
+],
+"hbo:5070": [
+[
+"niedab",
+1
+]
+],
+"hbo:5071": [
+[
+"aafrin we dem waahn gi",
+1
+]
+],
+"hbo:5080": [
+[
+"yu mek tek we",
+1
+]
+],
+"hbo:5089a": [
+[
+"it",
+6
+],
+[
+"ar",
+3
+],
+[
+"di plies",
+1
+]
+],
+"hbo:5090": [
+[
+"im jraiv",
+1
+],
+[
+"im liid",
+1
+],
+[
+"mek bluo",
+1
+],
+[
+"mek jraiv",
+1
+]
+],
+"hbo:5104": [
+[
+"riva",
+6
+]
+],
+"hbo:5105a": [
+[
+"wi",
+94
+],
+[
+"wi wi",
+2
+],
+[
+"wiself",
+1
+],
+[
+"wi uon",
+1
+],
+[
+"fi wi",
+1
+]
+],
+"hbo:5105b": [
+[
+"it",
+11
+],
+[
+"im",
+8
+],
+[
+"dem",
+5
+],
+[
+"alta",
+1
+],
+[
+"fram",
+1
+]
+],
+"hbo:5115a": [
+[
+"mi ago priez",
+1
+]
+],
+"hbo:5117": [
+[
+"gi res",
+3
+],
+[
+"res",
+1
+],
+[
+"lan",
+1
+],
+[
+"dem put",
+1
+]
+],
+"hbo:5126": [
+[
+"nun",
+3
+]
+],
+"hbo:5127": [
+[
+"ron we",
+5
+],
+[
+"ron",
+1
+],
+[
+"mek wi ron we",
+1
+],
+[
+"aid",
+1
+]
+],
+"hbo:5128": [
+[
+"im mek chravl roun roun",
+1
+]
+],
+"hbo:5141": [
+[
+"ring dem",
+1
+],
+[
+"ierin",
+1
+],
+[
+"ierin dem",
+1
+]
+],
+"hbo:5146": [
+[
+"nowa",
+21
+]
+],
+"hbo:5148": [
+[
+"liid",
+3
+]
+],
+"hbo:5152": [
+[
+"nieyar",
+2
+]
+],
+"hbo:5157": [
+[
+"ago gi kip",
+1
+]
+],
+"hbo:5158": [
+[
+"riva",
+4
+]
+],
+"hbo:5159": [
+[
+"piipl",
+1
+],
+[
+"notn get",
+1
+]
+],
+"hbo:5162": [
+[
+"mek fiil beta",
+2
+],
+[
+"sari",
+1
+],
+[
+"mi sari",
+1
+],
+[
+"fiil beta",
+1
+],
+[
+"chienj main",
+1
+],
+[
+"fiil sari",
+1
+]
+],
+"hbo:5168": [
+[
+"wi",
+2
+]
+],
+"hbo:5175": [
+[
+"siniek",
+6
+]
+],
+"hbo:5178": [
+[
+"branz",
+2
+],
+[
+"branz chien",
+1
+]
+],
+"hbo:5186": [
+[
+"chrech out",
+13
+],
+[
+"ton",
+1
+]
+],
+"hbo:5188": [
+[
+"sitn eng dong",
+1
+]
+],
+"hbo:5193": [
+[
+"plaant",
+1
+]
+],
+"hbo:5204a": [
+[
+"mi",
+43
+]
+],
+"hbo:5207": [
+[
+"swiit",
+2
+]
+],
+"hbo:5216": [
+[
+"lamp dem",
+1
+]
+],
+"hbo:5219": [
+[
+"spais",
+2
+]
+],
+"hbo:5221": [
+[
+"kil",
+7
+],
+[
+"lik",
+6
+],
+[
+"im kil",
+2
+],
+[
+"mash op",
+1
+],
+[
+"kil aaf",
+1
+],
+[
+"biit op",
+1
+],
+[
+"mi ago kil",
+1
+],
+[
+"mi lik",
+1
+]
+],
+"hbo:5227": [
+[
+"fi",
+1
+]
+],
+"hbo:5230": [
+[
+"dem plan",
+1
+]
+],
+"hbo:5234": [
+[
+"im nuo",
+3
+],
+[
+"nuo",
+2
+],
+[
+"luk",
+1
+]
+],
+"hbo:5234a": [
+[
+"im mek laik chrienja",
+1
+]
+],
+"hbo:5236": [
+[
+"chrienja",
+1
+]
+],
+"hbo:5237": [
+[
+"chrienja",
+1
+]
+],
+"hbo:5254": [
+[
+"tes",
+2
+],
+[
+"mi ago tes",
+1
+],
+[
+"unu tes",
+1
+],
+[
+"dem tes",
+1
+]
+],
+"hbo:5265": [
+[
+"dem lef",
+4
+],
+[
+"lef",
+3
+],
+[
+"a muuv",
+1
+],
+[
+"lef go",
+1
+],
+[
+"kom",
+1
+],
+[
+"go aan",
+1
+],
+[
+"lef chravl",
+1
+],
+[
+"go",
+1
+]
+],
+"hbo:5271": [
+[
+"likl",
+1
+]
+],
+"hbo:5273": [
+[
+"gud gud tingz",
+1
+]
+],
+"hbo:5275": [
+[
+"slipaz dem",
+1
+],
+[
+"slipaz",
+1
+]
+],
+"hbo:5283": [
+[
+"nieman",
+2
+]
+],
+"hbo:5287": [
+[
+"dash",
+1
+]
+],
+"hbo:5288": [
+[
+"bwai",
+12
+],
+[
+"yong sorvant dem",
+2
+],
+[
+"bwai dem",
+1
+],
+[
+"yong man",
+1
+],
+[
+"bwai biebi",
+1
+],
+[
+"yong man dem",
+1
+],
+[
+"pikni",
+1
+]
+],
+"hbo:5291": [
+[
+"sorvant gyal dem",
+1
+],
+[
+"gyal",
+1
+]
+],
+"hbo:5301": [
+[
+"im bluo",
+1
+]
+],
+"hbo:5307": [
+[
+"jrap dong",
+3
+],
+[
+"im jrap",
+2
+],
+[
+"faal dong",
+2
+],
+[
+"mek jrap",
+1
+],
+[
+"kil",
+1
+],
+[
+"ded ago jrap dong",
+1
+],
+[
+"unu ago ded",
+1
+],
+[
+"fried",
+1
+]
+],
+"hbo:5310": [
+[
+"brok",
+1
+]
+],
+"hbo:5310a": [
+[
+"piipl kom",
+1
+]
+],
+"hbo:5315": [
+[
+"sitn",
+6
+],
+[
+"suol",
+4
+],
+[
+"piipl dem",
+2
+],
+[
+"laif",
+2
+],
+[
+"di bret",
+1
+],
+[
+"alaiv",
+1
+],
+[
+"mi",
+1
+],
+[
+"piipl",
+1
+]
+],
+"hbo:5321": [
+[
+"naftali",
+3
+]
+],
+"hbo:5324": [
+[
+"tan op chriet",
+1
+]
+],
+"hbo:5331": [
+[
+"eva",
+1
+]
+],
+"hbo:5337": [
+[
+"siev",
+2
+],
+[
+"frii",
+2
+],
+[
+"yu frii",
+1
+],
+[
+"im siev",
+1
+],
+[
+"dem tek we sitn",
+1
+]
+],
+"hbo:5347": [
+[
+"uman",
+3
+],
+[
+"uman animal",
+1
+]
+],
+"hbo:5352": [
+[
+"lef ponish",
+1
+]
+],
+"hbo:5358": [
+[
+"pie bak",
+1
+]
+],
+"hbo:5362a": [
+[
+"go roun",
+1
+]
+],
+"hbo:5375": [
+[
+"kyari",
+9
+],
+[
+"luk op",
+4
+],
+[
+"yu paadn",
+2
+],
+[
+"man kyari",
+2
+],
+[
+"it lif op",
+1
+],
+[
+"shi baal out",
+1
+],
+[
+"lif op",
+1
+],
+[
+"tek",
+1
+]
+],
+"hbo:5377": [
+[
+"chrik",
+1
+]
+],
+"hbo:5381": [
+[
+"dem kech op",
+1
+]
+],
+"hbo:5387": [
+[
+"liida dem",
+4
+],
+[
+"ruula",
+1
+]
+],
+"hbo:5394": [
+[
+"tek aaf",
+1
+],
+[
+"im ago ron out",
+1
+]
+],
+"hbo:5397": [
+[
+"bret",
+2
+]
+],
+"hbo:5401": [
+[
+"kis",
+3
+],
+[
+"ago du",
+1
+]
+],
+"hbo:5406": [
+[
+"leta",
+1
+]
+],
+"hbo:5408": [
+[
+"kot op",
+2
+]
+],
+"hbo:5414": [
+[
+"gi",
+38
+],
+[
+"put",
+7
+],
+[
+"im put",
+5
+],
+[
+"mi gi",
+4
+],
+[
+"mi ago gi",
+4
+],
+[
+"im gi",
+4
+],
+[
+"mi put",
+3
+],
+[
+"yu gi",
+2
+]
+],
+"hbo:5416": [
+[
+"nietan",
+5
+]
+],
+"hbo:5422": [
+[
+"brok dong",
+1
+]
+],
+"hbo:5437": [
+[
+"dem maach roun",
+3
+],
+[
+"kom roun",
+1
+],
+[
+"im ton we",
+1
+],
+[
+"mek go roun",
+1
+],
+[
+"maach roun",
+1
+],
+[
+"muuv we",
+1
+],
+[
+"ton",
+1
+]
+],
+"hbo:5439": [
+[
+"roun",
+6
+],
+[
+"aal roun",
+3
+],
+[
+"aal said dem",
+1
+],
+[
+"evri said",
+1
+]
+],
+"hbo:5442": [
+[
+"bush",
+1
+]
+],
+"hbo:5445": [
+[
+"ago kyari",
+1
+]
+],
+"hbo:5450": [
+[
+"aad wok",
+1
+],
+[
+"sofa aad wok",
+1
+],
+[
+"wok",
+1
+]
+],
+"hbo:5459": [
+[
+"speshal piipl",
+1
+]
+],
+"hbo:5462": [
+[
+"kova op",
+1
+],
+[
+"shet",
+1
+],
+[
+"lak iin",
+1
+],
+[
+"lak op",
+1
+],
+[
+"tait",
+1
+]
+],
+"hbo:5470": [
+[
+"prizn",
+2
+]
+],
+"hbo:5483": [
+[
+"aas dem",
+5
+]
+],
+"hbo:5488": [
+[
+"riid dem",
+2
+],
+[
+"red",
+1
+]
+],
+"hbo:5493": [
+[
+"tek we",
+4
+],
+[
+"tek aaf",
+2
+],
+[
+"dem ton we",
+2
+],
+[
+"mek mi go nier",
+1
+],
+[
+"im kom nier",
+1
+],
+[
+"im mek aaf",
+1
+],
+[
+"lef out",
+1
+]
+],
+"hbo:5503": [
+[
+"sel tingz",
+1
+],
+[
+"biznizman dem",
+1
+]
+],
+"hbo:5512a": [
+[
+"sin",
+2
+]
+],
+"hbo:5514": [
+[
+"sainai",
+8
+]
+],
+"hbo:5518": [
+[
+"pat dem",
+1
+]
+],
+"hbo:5523": [
+[
+"sokot",
+1
+]
+],
+"hbo:5545": [
+[
+"paadn",
+1
+],
+[
+"mi paadn",
+1
+],
+[
+"mi ago paadn",
+1
+]
+],
+"hbo:5553": [
+[
+"rak",
+3
+]
+],
+"hbo:5561": [
+[
+"smel swiit",
+1
+]
+],
+"hbo:5564": [
+[
+"im put",
+1
+]
+],
+"hbo:5572": [
+[
+"bush",
+4
+],
+[
+"di bush",
+1
+]
+],
+"hbo:5582": [
+[
+"uol op",
+1
+]
+],
+"hbo:5587": [
+[
+"tingk",
+1
+]
+],
+"hbo:5602": [
+[
+"boul",
+1
+]
+],
+"hbo:5608": [
+[
+"kount",
+4
+],
+[
+"tel",
+2
+],
+[
+"im tel",
+1
+],
+[
+"wi tel",
+1
+],
+[
+"dem tel",
+1
+]
+],
+"hbo:5608a": [
+[
+"laa tiicha",
+2
+]
+],
+"hbo:5612": [
+[
+"buk",
+5
+]
+],
+"hbo:5617": [
+[
+"sefarvaim",
+1
+]
+],
+"hbo:5619": [
+[
+"dem ago stuon",
+1
+]
+],
+"hbo:5631": [
+[
+"big man",
+1
+]
+],
+"hbo:5641": [
+[
+"aid",
+1
+]
+],
+"hbo:5647": [
+[
+"sorv",
+11
+],
+[
+"wok",
+3
+],
+[
+"wi ago sorv",
+2
+],
+[
+"ago sorv",
+1
+],
+[
+"mek sorv",
+1
+],
+[
+"mi wi wok",
+1
+],
+[
+"yu ago du",
+1
+],
+[
+"mek wok",
+1
+]
+],
+"hbo:5650": [
+[
+"sorvant",
+17
+],
+[
+"sorvant dem",
+9
+],
+[
+"big man dem",
+7
+],
+[
+"sliev",
+6
+],
+[
+"man wok",
+2
+],
+[
+"big man",
+1
+]
+],
+"hbo:5656": [
+[
+"wok",
+7
+],
+[
+"aad wok",
+2
+],
+[
+"paasuova",
+2
+]
+],
+"hbo:5668": [
+[
+"sieka",
+2
+],
+[
+"so dat",
+1
+]
+],
+"hbo:5674": [
+[
+"kraas",
+3
+],
+[
+"wi go",
+2
+],
+[
+"yu kraas",
+2
+],
+[
+"kraas uova",
+2
+],
+[
+"chravl",
+1
+],
+[
+"paas de",
+1
+],
+[
+"mi ago paas",
+1
+],
+[
+"go aan",
+1
+]
+],
+"hbo:5676": [
+[
+"said",
+2
+],
+[
+"kraas",
+1
+]
+],
+"hbo:5677": [
+[
+"eba",
+2
+]
+],
+"hbo:5680": [
+[
+"iibruu",
+5
+],
+[
+"iibruu piipl dem",
+2
+]
+],
+"hbo:5682": [
+[
+"abarim",
+1
+]
+],
+"hbo:5695": [
+[
+"kyaaf",
+5
+]
+],
+"hbo:5699": [
+[
+"kyaat dem",
+2
+]
+],
+"hbo:5700a": [
+[
+"eglan",
+2
+]
+],
+"hbo:5703": [
+[
+"eva",
+1
+]
+],
+"hbo:5704": [
+[
+"til",
+24
+],
+[
+"tu",
+10
+],
+[
+"fi",
+5
+],
+[
+"a",
+3
+],
+[
+"wie tu",
+3
+],
+[
+"nat iivn",
+2
+],
+[
+"ou",
+2
+],
+[
+"aal wie",
+2
+]
+],
+"hbo:5707": [
+[
+"lai",
+1
+]
+],
+"hbo:5712": [
+[
+"piipl dem",
+12
+],
+[
+"piipl",
+1
+],
+[
+"gyada",
+1
+],
+[
+"miitn",
+1
+]
+],
+"hbo:5715": [
+[
+"laa",
+3
+],
+[
+"tingz memba",
+1
+]
+],
+"hbo:5731": [
+[
+"iidn",
+3
+]
+],
+"hbo:5749a": [
+[
+"mi kaal witnis",
+1
+],
+[
+"waan",
+1
+]
+],
+"hbo:5750": [
+[
+"agen",
+7
+],
+[
+"muor",
+5
+],
+[
+"stil",
+4
+],
+[
+"muo",
+3
+],
+[
+"no muo",
+3
+],
+[
+"im stil",
+2
+],
+[
+"fram nou",
+1
+],
+[
+"az lang",
+1
+]
+],
+"hbo:5755a": [
+[
+"ava",
+1
+]
+],
+"hbo:5769": [
+[
+"eva",
+11
+],
+[
+"fi eva",
+3
+],
+[
+"laas fi eva",
+2
+]
+],
+"hbo:5771": [
+[
+"rang du",
+4
+],
+[
+"sin",
+2
+],
+[
+"sin dem du",
+1
+]
+],
+"hbo:5774": [
+[
+"mek flai",
+1
+]
+],
+"hbo:5775": [
+[
+"bod",
+6
+],
+[
+"bod dem",
+4
+],
+[
+"di bod",
+2
+]
+],
+"hbo:5782": [
+[
+"muuv",
+1
+]
+],
+"hbo:5785": [
+[
+"skin",
+3
+]
+],
+"hbo:5786": [
+[
+"chap out",
+1
+]
+],
+"hbo:5794": [
+[
+"chrang",
+2
+]
+],
+"hbo:5795": [
+[
+"guot dem",
+2
+],
+[
+"guot",
+1
+]
+],
+"hbo:5797": [
+[
+"chrent",
+1
+]
+],
+"hbo:5800": [
+[
+"dem lef",
+3
+],
+[
+"im lef",
+2
+],
+[
+"wi lef",
+1
+],
+[
+"tap",
+1
+],
+[
+"im ton bak",
+1
+],
+[
+"du",
+1
+],
+[
+"yu lef",
+1
+]
+],
+"hbo:5804": [
+[
+"gaaza",
+1
+]
+],
+"hbo:5825": [
+[
+"aziika",
+2
+]
+],
+"hbo:5826": [
+[
+"elp",
+2
+]
+],
+"hbo:5828": [
+[
+"elpa",
+1
+]
+],
+"hbo:5830": [
+[
+"ezra",
+5
+]
+],
+"hbo:5857": [
+[
+"ai",
+1
+]
+],
+"hbo:5867a": [
+[
+"iilam",
+1
+]
+],
+"hbo:5869": [
+[
+"yai",
+13
+],
+[
+"infronta",
+8
+],
+[
+"luk",
+3
+],
+[
+"wid",
+3
+],
+[
+"spring",
+3
+],
+[
+"pan",
+1
+],
+[
+"waahn",
+1
+],
+[
+"yai dem",
+1
+]
+],
+"hbo:5889": [
+[
+"onggri",
+1
+]
+],
+"hbo:5892": [
+[
+"siti",
+17
+],
+[
+"siti dem",
+6
+],
+[
+"toun dem",
+4
+],
+[
+"tong",
+1
+],
+[
+"tong dem",
+1
+],
+[
+"toun",
+1
+]
+],
+"hbo:5903": [
+[
+"niekid",
+3
+]
+],
+"hbo:5921": [
+[
+"pan",
+93
+],
+[
+"uova",
+45
+],
+[
+"gens",
+18
+],
+[
+"aaf",
+6
+],
+[
+"bai",
+6
+],
+[
+"fi",
+6
+],
+[
+"fram",
+5
+],
+[
+"wid",
+4
+]
+],
+"hbo:5922": [
+[
+"iina",
+1
+]
+],
+"hbo:5923": [
+[
+"juk",
+3
+]
+],
+"hbo:5927": [
+[
+"go op",
+20
+],
+[
+"kom op",
+7
+],
+[
+"bring op",
+5
+],
+[
+"kom",
+3
+],
+[
+"bon",
+2
+],
+[
+"yu bring op",
+2
+],
+[
+"mek im go op",
+2
+],
+[
+"im bon",
+1
+]
+],
+"hbo:5929": [
+[
+"liif",
+2
+]
+],
+"hbo:5930": [
+[
+"bon sakrifais",
+6
+],
+[
+"sakrifais",
+6
+]
+],
+"hbo:5945a": [
+[
+"muos ai",
+3
+]
+],
+"hbo:5953": [
+[
+"mek sofa",
+1
+]
+],
+"hbo:5959": [
+[
+"gyal",
+1
+]
+],
+"hbo:5971": [
+[
+"piipl dem",
+65
+],
+[
+"piipl",
+44
+],
+[
+"dem",
+3
+],
+[
+"suoja dem",
+3
+],
+[
+"suoja",
+2
+],
+[
+"izrel piipl",
+1
+],
+[
+"aami",
+1
+],
+[
+"dis piipl",
+1
+]
+],
+"hbo:5971a": [
+[
+"piipl dem",
+3
+]
+],
+"hbo:5973": [
+[
+"wid",
+32
+],
+[
+"gens",
+3
+],
+[
+"tu",
+2
+],
+[
+"yu",
+2
+],
+[
+"nier",
+1
+],
+[
+"fram",
+1
+]
+],
+"hbo:5975": [
+[
+"tan op",
+13
+],
+[
+"tap",
+3
+],
+[
+"dem go tan op",
+1
+],
+[
+"wiet",
+1
+],
+[
+"stie",
+1
+],
+[
+"ago tan op",
+1
+],
+[
+"mi tan op",
+1
+],
+[
+"dem mek tan op",
+1
+]
+],
+"hbo:5978": [
+[
+"wid",
+2
+],
+[
+"de wid",
+1
+],
+[
+"fi",
+1
+]
+],
+"hbo:5982": [
+[
+"tan op pila",
+2
+],
+[
+"pila dem",
+1
+]
+],
+"hbo:5983": [
+[
+"amonait",
+2
+]
+],
+"hbo:5999": [
+[
+"sofa",
+1
+]
+],
+"hbo:6002": [
+[
+"amalekait",
+1
+]
+],
+"hbo:6003": [
+[
+"amalekait dem",
+1
+]
+],
+"hbo:6010": [
+[
+"dong iina",
+1
+],
+[
+"lou plies",
+1
+]
+],
+"hbo:6016a": [
+[
+"uoma",
+1
+]
+],
+"hbo:6018": [
+[
+"amri",
+1
+]
+],
+"hbo:6025": [
+[
+"griep dem",
+1
+]
+],
+"hbo:6030": [
+[
+"ansa",
+14
+],
+[
+"tel",
+1
+]
+],
+"hbo:6031": [
+[
+"chriit bad",
+1
+],
+[
+"du",
+1
+],
+[
+"mek sofa",
+1
+],
+[
+"dem mek sofa",
+1
+],
+[
+"mek ombl",
+1
+]
+],
+"hbo:6031b": [
+[
+"sing",
+2
+],
+[
+"shout",
+1
+],
+[
+"baal",
+1
+],
+[
+"sing out",
+1
+],
+[
+"sing bak an fuot tu wan aneda",
+1
+]
+],
+"hbo:6040": [
+[
+"sofa",
+1
+]
+],
+"hbo:6049a": [
+[
+"bring",
+1
+]
+],
+"hbo:6051": [
+[
+"kloud",
+7
+],
+[
+"kloud dem",
+3
+],
+[
+"di kloud",
+1
+]
+],
+"hbo:6060": [
+[
+"chien dem",
+1
+]
+],
+"hbo:6062": [
+[
+"aanak",
+1
+]
+],
+"hbo:6075": [
+[
+"dem tek",
+1
+]
+],
+"hbo:6083": [
+[
+"dos",
+6
+],
+[
+"di dos",
+2
+]
+],
+"hbo:6084a": [
+[
+"afra",
+2
+]
+],
+"hbo:6086": [
+[
+"chrii",
+17
+],
+[
+"wud",
+14
+],
+[
+"chrii dem",
+4
+],
+[
+"fruut",
+1
+],
+[
+"di",
+1
+],
+[
+"tik",
+1
+]
+],
+"hbo:6087a": [
+[
+"im fiil sed",
+1
+],
+[
+"unu wori",
+1
+]
+],
+"hbo:6089a": [
+[
+"pien",
+1
+]
+],
+"hbo:6093": [
+[
+"pien",
+1
+],
+[
+"wok aad",
+1
+]
+],
+"hbo:6098": [
+[
+"wa du",
+1
+],
+[
+"tel du",
+1
+]
+],
+"hbo:6099": [
+[
+"chranga",
+1
+],
+[
+"chrang",
+1
+],
+[
+"chrang muo",
+1
+]
+],
+"hbo:6105": [
+[
+"dem get chrang",
+1
+]
+],
+"hbo:6106": [
+[
+"siem",
+3
+],
+[
+"buon dem",
+2
+],
+[
+"buon",
+1
+],
+[
+"blod",
+1
+]
+],
+"hbo:6113": [
+[
+"no mek",
+1
+]
+],
+"hbo:6117": [
+[
+"im chrik",
+1
+]
+],
+"hbo:6118": [
+[
+"kaaz",
+1
+]
+],
+"hbo:6119": [
+[
+"iil",
+2
+]
+],
+"hbo:6123": [
+[
+"im tai op",
+1
+]
+],
+"hbo:6131": [
+[
+"fi kripl",
+1
+]
+],
+"hbo:6135": [
+[
+"kudn av pikni",
+1
+]
+],
+"hbo:6137": [
+[
+"skaapiyan",
+1
+]
+],
+"hbo:6153": [
+[
+"iivnin",
+12
+],
+[
+"son",
+1
+]
+],
+"hbo:6157": [
+[
+"flai",
+4
+]
+],
+"hbo:6158": [
+[
+"blak bod",
+1
+],
+[
+"blak bod dem",
+1
+]
+],
+"hbo:6160": [
+[
+"plien dem",
+2
+],
+[
+"araba",
+1
+]
+],
+"hbo:6172": [
+[
+"wiik",
+1
+]
+],
+"hbo:6174": [
+[
+"niekid",
+1
+]
+],
+"hbo:6175": [
+[
+"chrikifai",
+1
+]
+],
+"hbo:6185": [
+[
+"no no pikni",
+1
+]
+],
+"hbo:6186": [
+[
+"im put",
+1
+],
+[
+"im pak",
+1
+]
+],
+"hbo:6189": [
+[
+"man sorkomsaiz",
+1
+]
+],
+"hbo:6195": [
+[
+"chrik",
+1
+]
+],
+"hbo:6212": [
+[
+"plaant",
+7
+],
+[
+"plaant dem",
+3
+]
+],
+"hbo:6213": [
+[
+"du",
+47
+],
+[
+"mek",
+23
+],
+[
+"dem du",
+7
+],
+[
+"yu du",
+6
+],
+[
+"mi du",
+4
+],
+[
+"dem mek",
+4
+],
+[
+"im did mek",
+3
+],
+[
+"mi ago mek",
+3
+]
+],
+"hbo:6215": [
+[
+"iisaa",
+20
+]
+],
+"hbo:6218": [
+[
+"tent die",
+2
+]
+],
+"hbo:6223": [
+[
+"rich man",
+1
+]
+],
+"hbo:6224": [
+[
+"tent",
+1
+]
+],
+"hbo:6225": [
+[
+"ful op smuok",
+1
+]
+],
+"hbo:6227": [
+[
+"smuok",
+2
+]
+],
+"hbo:6235": [
+[
+"ten",
+7
+]
+],
+"hbo:6240": [
+[
+"ilevn",
+2
+],
+[
+"fiftiin",
+2
+],
+[
+"twenti tuu",
+1
+],
+[
+"sevntiin",
+1
+],
+[
+"twelv",
+1
+],
+[
+"totiin",
+1
+],
+[
+"fuotiin",
+1
+]
+],
+"hbo:6242": [
+[
+"twenti",
+5
+],
+[
+"twenti sevn",
+1
+],
+[
+"twenti tuu",
+1
+]
+],
+"hbo:6249": [
+[
+"ilevn",
+1
+]
+],
+"hbo:6253": [
+[
+"ashtoret",
+1
+]
+],
+"hbo:6256": [
+[
+"iivnin",
+2
+],
+[
+"taim",
+2
+],
+[
+"wen",
+1
+]
+],
+"hbo:6258": [
+[
+"nou",
+19
+],
+[
+"so nou",
+6
+]
+],
+"hbo:6279": [
+[
+"prie",
+2
+],
+[
+"ansa",
+1
+]
+],
+"hbo:6286": [
+[
+"buos",
+1
+]
+],
+"hbo:6290": [
+[
+"paran",
+2
+]
+],
+"hbo:6293": [
+[
+"kom miit",
+1
+],
+[
+"im wi kil",
+1
+],
+[
+"put",
+1
+]
+],
+"hbo:6297": [
+[
+"badi",
+1
+],
+[
+"ded badi",
+1
+]
+],
+"hbo:6307": [
+[
+"padan ieram",
+2
+],
+[
+"a padan ieram",
+1
+]
+],
+"hbo:6310": [
+[
+"mout",
+7
+],
+[
+"se",
+7
+],
+[
+"lov",
+1
+],
+[
+"moch",
+1
+],
+[
+"nof",
+1
+],
+[
+"wa se",
+1
+],
+[
+"wa",
+1
+],
+[
+"chuu",
+1
+]
+],
+"hbo:6311": [
+[
+"ya",
+1
+]
+],
+"hbo:6318": [
+[
+"paatifa",
+1
+]
+],
+"hbo:6327": [
+[
+"skyata",
+2
+],
+[
+"wi ago skyata",
+1
+]
+],
+"hbo:6367": [
+[
+"pi ahairot",
+2
+]
+],
+"hbo:6368": [
+[
+"ashiz",
+1
+]
+],
+"hbo:6378": [
+[
+"bakl",
+1
+]
+],
+"hbo:6381": [
+[
+"mirikl",
+1
+],
+[
+"aad",
+1
+]
+],
+"hbo:6382": [
+[
+"wandaful",
+1
+]
+],
+"hbo:6389": [
+[
+"peleg",
+1
+]
+],
+"hbo:6413": [
+[
+"siev wie",
+1
+],
+[
+"likl bit piipl",
+1
+]
+],
+"hbo:6419": [
+[
+"prie",
+1
+]
+],
+"hbo:6430": [
+[
+"filistin",
+8
+],
+[
+"filistin dem",
+2
+],
+[
+"filistin piipl",
+1
+]
+],
+"hbo:6435": [
+[
+"ef",
+3
+],
+[
+"ar els",
+2
+],
+[
+"kyaahn mek",
+1
+],
+[
+"se",
+1
+],
+[
+"no waahn",
+1
+],
+[
+"mait",
+1
+],
+[
+"so dat no",
+1
+]
+],
+"hbo:6437": [
+[
+"ton",
+2
+],
+[
+"im luk",
+1
+],
+[
+"kom",
+1
+],
+[
+"ton we",
+1
+]
+],
+"hbo:6438": [
+[
+"kaana dem",
+1
+]
+],
+"hbo:6440": [
+[
+"infronta",
+40
+],
+[
+"fies",
+15
+],
+[
+"fram",
+8
+],
+[
+"sieka",
+6
+],
+[
+"bifuo",
+6
+],
+[
+"uova",
+3
+],
+[
+"di fies",
+3
+],
+[
+"gens",
+3
+]
+],
+"hbo:6446": [
+[
+"nof difrant kola",
+3
+]
+],
+"hbo:6449": [
+[
+"pizga",
+1
+]
+],
+"hbo:6452": [
+[
+"mi ago paas",
+1
+],
+[
+"im paas",
+1
+]
+],
+"hbo:6452a": [
+[
+"go ya go de",
+1
+],
+[
+"dem jomp op dong",
+1
+]
+],
+"hbo:6453": [
+[
+"paasuova",
+2
+]
+],
+"hbo:6458": [
+[
+"kot",
+1
+]
+],
+"hbo:6459": [
+[
+"faalz gad",
+1
+]
+],
+"hbo:6470": [
+[
+"wori bad",
+1
+]
+],
+"hbo:6471": [
+[
+"taim",
+9
+],
+[
+"tuu taim",
+4
+],
+[
+"nou",
+2
+]
+],
+"hbo:6484": [
+[
+"beg",
+1
+]
+],
+"hbo:6485": [
+[
+"put",
+3
+],
+[
+"memba",
+1
+],
+[
+"im put in chaaj",
+1
+],
+[
+"ago kom elp chuu",
+1
+],
+[
+"kom elp",
+1
+],
+[
+"kount",
+1
+]
+],
+"hbo:6491": [
+[
+"uopm",
+2
+],
+[
+"ago uopm",
+1
+]
+],
+"hbo:6499": [
+[
+"bulkou",
+5
+]
+],
+"hbo:6502": [
+[
+"pairam",
+1
+]
+],
+"hbo:6504": [
+[
+"difrant ago plit op",
+1
+]
+],
+"hbo:6509": [
+[
+"unu av nof nof pikni",
+2
+],
+[
+"mi ago gi pikni",
+2
+],
+[
+"av nof nof pikni",
+2
+],
+[
+"av pikni",
+1
+],
+[
+"unu av pikni",
+1
+],
+[
+"dem av nof nof pikni",
+1
+]
+],
+"hbo:6510": [
+[
+"kou",
+2
+]
+],
+"hbo:6522": [
+[
+"perizait piipl",
+1
+],
+[
+"perizait dem",
+1
+]
+],
+"hbo:6524": [
+[
+"bos out",
+1
+]
+],
+"hbo:6529": [
+[
+"fruut",
+10
+],
+[
+"an fruut",
+1
+],
+[
+"av pikni",
+1
+]
+],
+"hbo:6531": [
+[
+"wikid wikid",
+2
+]
+],
+"hbo:6532": [
+[
+"kortn",
+1
+]
+],
+"hbo:6539": [
+[
+"porsha",
+4
+]
+],
+"hbo:6544": [
+[
+"unu tek we",
+1
+]
+],
+"hbo:6547": [
+[
+"fiera",
+66
+]
+],
+"hbo:6555": [
+[
+"dem go aal uova",
+1
+]
+],
+"hbo:6561": [
+[
+"tek aaf",
+1
+]
+],
+"hbo:6565": [
+[
+"brok",
+1
+]
+],
+"hbo:6566": [
+[
+"dem pred out",
+1
+]
+],
+"hbo:6571": [
+[
+"raida dem",
+4
+]
+],
+"hbo:6572": [
+[
+"wa se",
+1
+]
+],
+"hbo:6578": [
+[
+"yuufrietiiz",
+1
+]
+],
+"hbo:6584": [
+[
+"dem tek aaf",
+1
+]
+],
+"hbo:6588": [
+[
+"rang du",
+1
+]
+],
+"hbo:6597": [
+[
+"sodn",
+1
+]
+],
+"hbo:6605": [
+[
+"uopm",
+4
+],
+[
+"im mek av",
+1
+],
+[
+"shi uopm",
+1
+]
+],
+"hbo:6607": [
+[
+"duor",
+2
+],
+[
+"a",
+1
+],
+[
+"nier duor",
+1
+]
+],
+"hbo:6619": [
+[
+"pitom",
+1
+]
+],
+"hbo:6622": [
+[
+"tel miin",
+3
+],
+[
+"im tel miin",
+1
+],
+[
+"im tel",
+1
+]
+],
+"hbo:6623": [
+[
+"miinin",
+1
+]
+],
+"hbo:6629": [
+[
+"shiip",
+6
+],
+[
+"shiip dem",
+2
+]
+],
+"hbo:6635": [
+[
+"aami dem",
+2
+],
+[
+"evriting",
+1
+],
+[
+"powa",
+1
+],
+[
+"aami",
+1
+],
+[
+"we av aal a di powa",
+1
+]
+],
+"hbo:6651": [
+[
+"stuor op",
+1
+]
+],
+"hbo:6654": [
+[
+"said",
+1
+],
+[
+"saida",
+1
+]
+],
+"hbo:6662": [
+[
+"du wa rait",
+3
+],
+[
+"du rait",
+1
+]
+],
+"hbo:6663": [
+[
+"ago mek tingz rait bitwiin",
+1
+]
+],
+"hbo:6666": [
+[
+"rait",
+2
+],
+[
+"wa rait",
+1
+]
+],
+"hbo:6667a": [
+[
+"zedikaiya",
+3
+]
+],
+"hbo:6672": [
+[
+"ruuf",
+1
+]
+],
+"hbo:6672a": [
+[
+"migl die",
+3
+]
+],
+"hbo:6677": [
+[
+"nek",
+6
+]
+],
+"hbo:6679": [
+[
+"kech",
+1
+]
+],
+"hbo:6680": [
+[
+"tel",
+11
+],
+[
+"mi tel",
+6
+],
+[
+"se",
+4
+],
+[
+"did tel",
+3
+],
+[
+"gi aada",
+3
+],
+[
+"gi",
+1
+],
+[
+"gi kip",
+1
+]
+],
+"hbo:6684": [
+[
+"kip we",
+1
+]
+],
+"hbo:6685": [
+[
+"fram fuud",
+1
+]
+],
+"hbo:6696b": [
+[
+"shiep",
+1
+]
+],
+"hbo:6697": [
+[
+"rak",
+2
+]
+],
+"hbo:6711": [
+[
+"mek fon",
+2
+],
+[
+"a laaf aafa",
+1
+],
+[
+"daans",
+1
+]
+],
+"hbo:6718": [
+[
+"kech wail animal",
+1
+],
+[
+"wail animal miit",
+1
+],
+[
+"som wail animal",
+1
+]
+],
+"hbo:6718a": [
+[
+"fuud",
+1
+]
+],
+"hbo:6718b": [
+[
+"get fuud",
+1
+]
+],
+"hbo:6721": [
+[
+"saidan",
+2
+]
+],
+"hbo:6722": [
+[
+"saidan piipl",
+1
+]
+],
+"hbo:6738": [
+[
+"protek",
+1
+]
+],
+"hbo:6742": [
+[
+"roun",
+1
+]
+],
+"hbo:6743": [
+[
+"du gud",
+1
+],
+[
+"mek kom out gud",
+1
+],
+[
+"wok",
+1
+],
+[
+"ago gwaan gud",
+1
+]
+],
+"hbo:6743a": [
+[
+"kom powa",
+1
+]
+],
+"hbo:6748": [
+[
+"ruos",
+2
+]
+],
+"hbo:6754": [
+[
+"luk laik",
+3
+]
+],
+"hbo:6757": [
+[
+"daak laik ded",
+1
+]
+],
+"hbo:6763": [
+[
+"rib dem",
+1
+],
+[
+"rib",
+1
+]
+],
+"hbo:6770": [
+[
+"chuot jrai",
+1
+]
+],
+"hbo:6772": [
+[
+"chuot jrai",
+1
+]
+],
+"hbo:6779": [
+[
+"staat gruo",
+1
+],
+[
+"mek gruo",
+1
+],
+[
+"it ago gruo",
+1
+],
+[
+"gruo op",
+1
+]
+],
+"hbo:6790": [
+[
+"zin",
+2
+]
+],
+"hbo:6798": [
+[
+"jrai op",
+1
+]
+],
+"hbo:6810": [
+[
+"yongga",
+1
+]
+],
+"hbo:6817": [
+[
+"baal out",
+3
+],
+[
+"im baal out",
+1
+],
+[
+"yu baal out",
+1
+],
+[
+"kaal out",
+1
+]
+],
+"hbo:6818": [
+[
+"baal",
+1
+],
+[
+"baal out",
+1
+],
+[
+"di baalin",
+1
+],
+[
+"baalin",
+1
+]
+],
+"hbo:6823": [
+[
+"kova",
+1
+]
+],
+"hbo:6833": [
+[
+"sitn",
+1
+]
+],
+"hbo:6835": [
+[
+"bakl",
+3
+]
+],
+"hbo:6845": [
+[
+"shi aid",
+1
+],
+[
+"aid",
+1
+]
+],
+"hbo:6852": [
+[
+"lef",
+1
+]
+],
+"hbo:6854": [
+[
+"bulfrag",
+2
+]
+],
+"hbo:6855": [
+[
+"zipuora",
+1
+]
+],
+"hbo:6862a": [
+[
+"enimi dem",
+1
+]
+],
+"hbo:6865": [
+[
+"taiya",
+1
+]
+],
+"hbo:6875": [
+[
+"baam",
+2
+]
+],
+"hbo:6879": [
+[
+"av siknis we mek im skin fasi fasi",
+1
+]
+],
+"hbo:6883": [
+[
+"siknis",
+1
+]
+],
+"hbo:6884": [
+[
+"mi tes",
+1
+]
+],
+"hbo:6886": [
+[
+"zarifat",
+1
+]
+],
+"hbo:6887": [
+[
+"wori",
+1
+],
+[
+"tai op",
+1
+],
+[
+"chobl",
+1
+]
+],
+"hbo:6888": [
+[
+"zerera",
+1
+]
+],
+"hbo:6891": [
+[
+"zaretan",
+1
+]
+],
+"hbo:6900": [
+[
+"griev",
+1
+]
+],
+"hbo:6903": [
+[
+"kaaz",
+1
+]
+],
+"hbo:6908": [
+[
+"gyada",
+1
+],
+[
+"gyada tugeda",
+1
+],
+[
+"kaal tugeda",
+1
+]
+],
+"hbo:6912": [
+[
+"beri",
+2
+],
+[
+"im beri",
+1
+]
+],
+"hbo:6913": [
+[
+"griev",
+1
+],
+[
+"tuum",
+1
+]
+],
+"hbo:6915": [
+[
+"ben dong ed",
+2
+],
+[
+"dem ben dong ed",
+1
+]
+],
+"hbo:6918": [
+[
+"uoli",
+1
+]
+],
+"hbo:6921": [
+[
+"iis",
+3
+],
+[
+"iis win",
+1
+]
+],
+"hbo:6924": [
+[
+"iis",
+4
+]
+],
+"hbo:6939": [
+[
+"kijran",
+1
+]
+],
+"hbo:6942": [
+[
+"shuo uoli",
+2
+],
+[
+"mek uoli",
+1
+],
+[
+"kip uoli",
+1
+],
+[
+"kliin arself",
+1
+]
+],
+"hbo:6944": [
+[
+"uoli",
+1
+]
+],
+"hbo:6945": [
+[
+"man dem sel badi",
+1
+]
+],
+"hbo:6946": [
+[
+"kiedesh",
+2
+]
+],
+"hbo:6950": [
+[
+"kaal tugeda",
+3
+],
+[
+"dem gyada",
+1
+]
+],
+"hbo:6951": [
+[
+"kroud",
+2
+],
+[
+"big gruup",
+1
+],
+[
+"piipl dem",
+1
+],
+[
+"gyada",
+1
+],
+[
+"piipl",
+1
+],
+[
+"piipl dem gyada",
+1
+]
+],
+"hbo:6960a": [
+[
+"mek gyada tugeda",
+1
+]
+],
+"hbo:6963": [
+[
+"soun",
+8
+],
+[
+"vais",
+5
+],
+[
+"tonda",
+4
+],
+[
+"baal",
+3
+],
+[
+"wa se",
+3
+],
+[
+"wa",
+2
+],
+[
+"se",
+2
+],
+[
+"louda",
+2
+]
+],
+"hbo:6965": [
+[
+"get op",
+13
+],
+[
+"mi ago mek",
+4
+],
+[
+"riez op",
+2
+],
+[
+"mi a mek",
+1
+],
+[
+"mi mek",
+1
+],
+[
+"im staat out",
+1
+],
+[
+"chrai",
+1
+],
+[
+"ago kom",
+1
+]
+],
+"hbo:6967": [
+[
+"ai",
+2
+]
+],
+"hbo:6973": [
+[
+"staat fried",
+1
+]
+],
+"hbo:6975": [
+[
+"makabush",
+1
+]
+],
+"hbo:6996": [
+[
+"yongga",
+2
+],
+[
+"likl",
+1
+],
+[
+"liklis",
+1
+]
+],
+"hbo:6996a": [
+[
+"likl",
+4
+],
+[
+"likla",
+1
+],
+[
+"yongga",
+1
+]
+],
+"hbo:6999": [
+[
+"bon",
+1
+],
+[
+"bon spais smel swiit",
+1
+]
+],
+"hbo:7004": [
+[
+"insens",
+2
+]
+],
+"hbo:7019": [
+[
+"soma",
+1
+]
+],
+"hbo:7023": [
+[
+"waal",
+1
+]
+],
+"hbo:7028": [
+[
+"kaishan",
+1
+]
+],
+"hbo:7043": [
+[
+"did go dong",
+2
+],
+[
+"kos",
+2
+],
+[
+"luk dong",
+2
+],
+[
+"mek lait",
+1
+],
+[
+"laka neva nof",
+1
+],
+[
+"bring dong",
+1
+]
+],
+"hbo:7045": [
+[
+"kos",
+1
+]
+],
+"hbo:7049": [
+[
+"im fling",
+1
+]
+],
+"hbo:7050": [
+[
+"sling",
+1
+]
+],
+"hbo:7058": [
+[
+"flowa",
+3
+]
+],
+"hbo:7062": [
+[
+"nof nof krap",
+1
+]
+],
+"hbo:7064": [
+[
+"ruum dem",
+1
+]
+],
+"hbo:7065": [
+[
+"staat get jelos",
+1
+],
+[
+"jelos",
+1
+]
+],
+"hbo:7068": [
+[
+"wel waahn",
+1
+]
+],
+"hbo:7069": [
+[
+"bai",
+1
+]
+],
+"hbo:7069a": [
+[
+"mek",
+1
+]
+],
+"hbo:7070": [
+[
+"tik",
+1
+]
+],
+"hbo:7093": [
+[
+"afta",
+4
+],
+[
+"en",
+2
+],
+[
+"don",
+1
+]
+],
+"hbo:7097": [
+[
+"afta",
+1
+],
+[
+"ej",
+1
+],
+[
+"said",
+1
+]
+],
+"hbo:7105": [
+[
+"riip",
+2
+],
+[
+"riip taim",
+1
+]
+],
+"hbo:7107": [
+[
+"beks",
+1
+]
+],
+"hbo:7120": [
+[
+"kuol",
+1
+]
+],
+"hbo:7121": [
+[
+"kaal",
+25
+],
+[
+"im kaal",
+6
+],
+[
+"dem kaal",
+5
+],
+[
+"shi kaal",
+3
+],
+[
+"dem baal out",
+2
+],
+[
+"ago kaal",
+2
+],
+[
+"dem ago kaal",
+1
+],
+[
+"go kaal",
+1
+]
+],
+"hbo:7122": [
+[
+"miit",
+8
+],
+[
+"brok out",
+1
+],
+[
+"kom miit",
+1
+]
+],
+"hbo:7126": [
+[
+"nier",
+2
+],
+[
+"im kom nier",
+2
+],
+[
+"kom nier",
+2
+],
+[
+"kom",
+1
+],
+[
+"aafa aafa",
+1
+],
+[
+"im aafa",
+1
+]
+],
+"hbo:7130": [
+[
+"mongks",
+7
+],
+[
+"beli",
+1
+],
+[
+"iina",
+1
+],
+[
+"ting dem",
+1
+],
+[
+"infronta",
+1
+],
+[
+"main",
+1
+]
+],
+"hbo:7133": [
+[
+"sakrifais",
+2
+]
+],
+"hbo:7136": [
+[
+"apm",
+1
+]
+],
+"hbo:7138": [
+[
+"nier",
+2
+],
+[
+"liv nier",
+1
+],
+[
+"kluos",
+1
+],
+[
+"nieba",
+1
+]
+],
+"hbo:7157": [
+[
+"kiriyat jiiyarim",
+1
+]
+],
+"hbo:7160": [
+[
+"shain",
+1
+]
+],
+"hbo:7161": [
+[
+"aan",
+3
+],
+[
+"aan dem",
+2
+]
+],
+"hbo:7165": [
+[
+"ring dem",
+1
+]
+],
+"hbo:7167": [
+[
+"tier",
+4
+],
+[
+"tier we",
+1
+]
+],
+"hbo:7175": [
+[
+"bod dem",
+1
+]
+],
+"hbo:7182": [
+[
+"pie main",
+1
+]
+],
+"hbo:7185": [
+[
+"ago mek aad",
+1
+],
+[
+"put evi",
+1
+]
+],
+"hbo:7186": [
+[
+"aad",
+3
+],
+[
+"rof rof",
+2
+],
+[
+"rof",
+1
+]
+],
+"hbo:7197": [
+[
+"pik op",
+1
+]
+],
+"hbo:7198": [
+[
+"rienbuo",
+3
+],
+[
+"aro",
+2
+],
+[
+"buo",
+1
+]
+],
+"hbo:7199": [
+[
+"aro",
+1
+]
+],
+"hbo:7200": [
+[
+"si",
+48
+],
+[
+"im si",
+11
+],
+[
+"mi si",
+8
+],
+[
+"luk",
+7
+],
+[
+"shi si",
+5
+],
+[
+"kom out",
+3
+],
+[
+"luk ya",
+3
+],
+[
+"kom",
+3
+]
+],
+"hbo:7210": [
+[
+"luk",
+1
+]
+],
+"hbo:7218": [
+[
+"tap",
+5
+],
+[
+"ed",
+4
+],
+[
+"liida",
+1
+],
+[
+"liida dem",
+1
+],
+[
+"gruup",
+1
+],
+[
+"staat",
+1
+],
+[
+"gruup dem",
+1
+]
+],
+"hbo:7223": [
+[
+"fos",
+3
+],
+[
+"fos wan",
+1
+],
+[
+"fos taim",
+1
+],
+[
+"paas",
+1
+]
+],
+"hbo:7225": [
+[
+"wen taim did staat",
+1
+]
+],
+"hbo:7227": [
+[
+"nof",
+6
+],
+[
+"lang",
+3
+],
+[
+"tuu moch",
+2
+],
+[
+"bad bad",
+1
+],
+[
+"uolda",
+1
+],
+[
+"nofa",
+1
+],
+[
+"nof muo",
+1
+],
+[
+"muo",
+1
+]
+],
+"hbo:7227a": [
+[
+"ed",
+1
+]
+],
+"hbo:7230": [
+[
+"nof nof",
+1
+],
+[
+"nof",
+1
+]
+],
+"hbo:7231": [
+[
+"ton nof",
+1
+]
+],
+"hbo:7233": [
+[
+"ten touzn dem",
+1
+],
+[
+"ten touzn",
+1
+]
+],
+"hbo:7235": [
+[
+"av nof nof pikni",
+2
+],
+[
+"nof nof",
+2
+],
+[
+"mi ago gi moch",
+2
+],
+[
+"ton nof",
+2
+],
+[
+"mek ton nof nof",
+1
+],
+[
+"mi ago mek nof nof",
+1
+],
+[
+"kip gruo",
+1
+],
+[
+"mi ago gi pikni",
+1
+]
+],
+"hbo:7235a": [
+[
+"kyan shuut gud gud",
+1
+]
+],
+"hbo:7235b": [
+[
+"big",
+1
+]
+],
+"hbo:7242": [
+[
+"chien",
+1
+]
+],
+"hbo:7243": [
+[
+"fuot",
+1
+]
+],
+"hbo:7251": [
+[
+"av siem siem",
+1
+]
+],
+"hbo:7259": [
+[
+"ribeka",
+9
+]
+],
+"hbo:7270": [
+[
+"spai",
+7
+],
+[
+"spai spai",
+1
+]
+],
+"hbo:7272": [
+[
+"fut",
+3
+],
+[
+"fala",
+1
+]
+],
+"hbo:7273": [
+[
+"waak",
+1
+]
+],
+"hbo:7275": [
+[
+"stuon",
+2
+]
+],
+"hbo:7287": [
+[
+"dem ruul",
+1
+],
+[
+"ruul",
+1
+]
+],
+"hbo:7291": [
+[
+"ron",
+2
+],
+[
+"dem ron afta",
+1
+],
+[
+"dem ron",
+1
+]
+],
+"hbo:7306a": [
+[
+"smel",
+1
+],
+[
+"aizak smel",
+1
+]
+],
+"hbo:7307": [
+[
+"win",
+3
+],
+[
+"spirit",
+2
+],
+[
+"bret",
+2
+],
+[
+"kuul",
+1
+],
+[
+"av bret",
+1
+],
+[
+"aat",
+1
+]
+],
+"hbo:7311": [
+[
+"lif op",
+3
+],
+[
+"aak gaan op",
+1
+],
+[
+"mi ago lif op",
+1
+]
+],
+"hbo:7321": [
+[
+"shout",
+3
+],
+[
+"shout out",
+1
+],
+[
+"gi",
+1
+]
+],
+"hbo:7323": [
+[
+"ron",
+2
+],
+[
+"dem kwik kwik bring",
+1
+]
+],
+"hbo:7330": [
+[
+"puor",
+1
+]
+],
+"hbo:7339": [
+[
+"uopm plies",
+1
+]
+],
+"hbo:7341": [
+[
+"waid",
+2
+]
+],
+"hbo:7342": [
+[
+"big",
+1
+]
+],
+"hbo:7343": [
+[
+"rieyab",
+2
+]
+],
+"hbo:7346": [
+[
+"reyobuom",
+7
+]
+],
+"hbo:7347": [
+[
+"grien",
+1
+]
+],
+"hbo:7350": [
+[
+"far",
+4
+],
+[
+"faar",
+1
+]
+],
+"hbo:7354": [
+[
+"riechel",
+9
+]
+],
+"hbo:7356": [
+[
+"gud",
+1
+]
+],
+"hbo:7358": [
+[
+"pikni",
+1
+]
+],
+"hbo:7363": [
+[
+"did a flai",
+1
+]
+],
+"hbo:7364": [
+[
+"bied",
+2
+],
+[
+"wash yuself",
+1
+],
+[
+"wash",
+1
+]
+],
+"hbo:7368": [
+[
+"far",
+2
+]
+],
+"hbo:7378": [
+[
+"fait",
+3
+],
+[
+"aagyu",
+1
+],
+[
+"unu aagyu",
+1
+]
+],
+"hbo:7381": [
+[
+"di smel",
+3
+],
+[
+"smel",
+2
+]
+],
+"hbo:7386": [
+[
+"emti",
+2
+]
+],
+"hbo:7392": [
+[
+"raida dem",
+2
+],
+[
+"im mek raid",
+1
+]
+],
+"hbo:7393": [
+[
+"bogi dem",
+4
+],
+[
+"bogi",
+3
+]
+],
+"hbo:7399": [
+[
+"sitn dem",
+2
+],
+[
+"sitn",
+1
+],
+[
+"tingz",
+1
+]
+],
+"hbo:7408": [
+[
+"dem did get",
+1
+],
+[
+"did get",
+1
+],
+[
+"dem get",
+1
+]
+],
+"hbo:7411": [
+[
+"im fling",
+2
+]
+],
+"hbo:7414": [
+[
+"raama",
+1
+]
+],
+"hbo:7420": [
+[
+"spier",
+1
+]
+],
+"hbo:7430": [
+[
+"kraal",
+3
+],
+[
+"muuv",
+2
+],
+[
+"muuv bout",
+1
+],
+[
+"we kraal",
+1
+]
+],
+"hbo:7431": [
+[
+"animal kraal",
+3
+],
+[
+"animal",
+2
+],
+[
+"animal we kraal pan di grong",
+1
+],
+[
+"we kraal",
+1
+],
+[
+"sitn",
+1
+]
+],
+"hbo:7451": [
+[
+"bad",
+11
+],
+[
+"wail",
+1
+],
+[
+"ogli",
+1
+],
+[
+"chobl",
+1
+],
+[
+"laik",
+1
+]
+],
+"hbo:7451b": [
+[
+"bad",
+2
+],
+[
+"wikid",
+1
+],
+[
+"wail",
+1
+]
+],
+"hbo:7452": [
+[
+"shout",
+1
+]
+],
+"hbo:7453": [
+[
+"nieba",
+5
+],
+[
+"fren",
+3
+],
+[
+"aneda",
+1
+]
+],
+"hbo:7455": [
+[
+"ogli",
+1
+]
+],
+"hbo:7456": [
+[
+"staat onggri",
+1
+]
+],
+"hbo:7458": [
+[
+"staavieshan",
+5
+],
+[
+"di staavieshan",
+3
+],
+[
+"onggri",
+1
+]
+],
+"hbo:7459": [
+[
+"onggri",
+1
+]
+],
+"hbo:7462": [
+[
+"tek kier",
+2
+],
+[
+"tek kier shiip",
+1
+],
+[
+"dem staat nyam",
+1
+],
+[
+"ago tek kier shepad",
+1
+]
+],
+"hbo:7466": [
+[
+"ruu",
+1
+]
+],
+"hbo:7473": [
+[
+"shepad",
+1
+]
+],
+"hbo:7486": [
+[
+"ramiisiiz",
+3
+]
+],
+"hbo:7489": [
+[
+"neva laik",
+2
+],
+[
+"mek fiil bad",
+1
+],
+[
+"fiil bad",
+1
+],
+[
+"yu mek chobl",
+1
+],
+[
+"mek chobl",
+1
+]
+],
+"hbo:7495": [
+[
+"get iil",
+1
+]
+],
+"hbo:7503": [
+[
+"im lef",
+1
+],
+[
+"lef",
+1
+]
+],
+"hbo:7504": [
+[
+"wiik",
+1
+]
+],
+"hbo:7508": [
+[
+"rifidim",
+2
+]
+],
+"hbo:7521": [
+[
+"yu tek gud",
+1
+]
+],
+"hbo:7523": [
+[
+"kil",
+1
+]
+],
+"hbo:7533": [
+[
+"staat fait",
+1
+]
+],
+"hbo:7534": [
+[
+"maaga",
+1
+]
+],
+"hbo:7535": [
+[
+"onggl",
+3
+],
+[
+"bot",
+1
+]
+],
+"hbo:7549": [
+[
+"ruuf",
+7
+],
+[
+"wan big ruuf",
+1
+],
+[
+"it",
+1
+]
+],
+"hbo:7563": [
+[
+"rang",
+1
+],
+[
+"wikid piipl dem",
+1
+]
+],
+"hbo:7578a": [
+[
+"we",
+1
+]
+],
+"hbo:7585": [
+[
+"iina griev",
+1
+],
+[
+"ded",
+1
+]
+],
+"hbo:7586": [
+[
+"saal",
+12
+]
+],
+"hbo:7592": [
+[
+"aks",
+2
+],
+[
+"im aks",
+1
+],
+[
+"dem aks",
+1
+],
+[
+"dem gi aks",
+1
+]
+],
+"hbo:7604": [
+[
+"lef",
+6
+],
+[
+"lef alaiv",
+1
+],
+[
+"dem lef",
+1
+]
+],
+"hbo:7611": [
+[
+"pikni dem",
+1
+]
+],
+"hbo:7617": [
+[
+"tek",
+1
+]
+],
+"hbo:7620": [
+[
+"wiik",
+2
+]
+],
+"hbo:7626": [
+[
+"chraib",
+3
+],
+[
+"chraib dem",
+2
+]
+],
+"hbo:7628": [
+[
+"prizna",
+1
+],
+[
+"kyari we",
+1
+]
+],
+"hbo:7637": [
+[
+"sevn",
+10
+]
+],
+"hbo:7641": [
+[
+"ed grien",
+6
+]
+],
+"hbo:7646": [
+[
+"nof",
+1
+],
+[
+"ago satisfai",
+1
+]
+],
+"hbo:7647": [
+[
+"nof fuud",
+3
+],
+[
+"nof fuud de",
+1
+]
+],
+"hbo:7648": [
+[
+"ful",
+1
+],
+[
+"ful op",
+1
+]
+],
+"hbo:7649": [
+[
+"av ful laif",
+1
+],
+[
+"av ful",
+1
+]
+],
+"hbo:7650": [
+[
+"swier",
+9
+],
+[
+"mi swier",
+3
+],
+[
+"im swier",
+2
+],
+[
+"mi ago mek swier",
+1
+],
+[
+"mek swier",
+1
+],
+[
+"unu swier",
+1
+]
+],
+"hbo:7651": [
+[
+"sevn",
+25
+],
+[
+"sevntiin",
+1
+],
+[
+"twenti sevn",
+1
+],
+[
+"faati chrii",
+1
+]
+],
+"hbo:7655": [
+[
+"sevn",
+1
+]
+],
+"hbo:7657": [
+[
+"sevnti faiv",
+2
+]
+],
+"hbo:7665": [
+[
+"brok",
+2
+],
+[
+"yu brok",
+1
+]
+],
+"hbo:7666": [
+[
+"bai",
+3
+],
+[
+"bai grien",
+2
+],
+[
+"sel",
+1
+]
+],
+"hbo:7668": [
+[
+"grien",
+2
+]
+],
+"hbo:7673": [
+[
+"im res",
+2
+],
+[
+"go tap",
+1
+]
+],
+"hbo:7676": [
+[
+"sabat",
+2
+]
+],
+"hbo:7703": [
+[
+"mash op",
+1
+]
+],
+"hbo:7704": [
+[
+"fiil",
+9
+],
+[
+"wail",
+2
+],
+[
+"fiil dem",
+2
+],
+[
+"di fiil dem",
+1
+]
+],
+"hbo:7706": [
+[
+"aal powa",
+2
+],
+[
+"av aal powa",
+1
+]
+],
+"hbo:7710": [
+[
+"bon",
+1
+]
+],
+"hbo:7716": [
+[
+"biebi shiip",
+4
+],
+[
+"miit",
+1
+],
+[
+"shiip",
+1
+]
+],
+"hbo:7720": [
+[
+"sitn shiep laik muun",
+1
+]
+],
+"hbo:7723": [
+[
+"notn",
+2
+]
+],
+"hbo:7725": [
+[
+"go bak",
+12
+],
+[
+"kom bak",
+8
+],
+[
+"ton bak",
+2
+],
+[
+"bring bak",
+2
+],
+[
+"dem ton bak",
+2
+],
+[
+"get beta",
+2
+],
+[
+"yu ago ton bak",
+1
+],
+[
+"go dong",
+1
+]
+],
+"hbo:7752": [
+[
+"wip",
+1
+]
+],
+"hbo:7760": [
+[
+"put",
+10
+],
+[
+"im put",
+3
+],
+[
+"mi ago mek",
+2
+],
+[
+"dem put",
+2
+],
+[
+"lait",
+2
+],
+[
+"wier",
+1
+],
+[
+"fi",
+1
+],
+[
+"im mek",
+1
+]
+],
+"hbo:7775": [
+[
+"baal elp",
+1
+]
+],
+"hbo:7779": [
+[
+"ago mash",
+1
+],
+[
+"ago bait",
+1
+]
+],
+"hbo:7782": [
+[
+"aan dem",
+7
+],
+[
+"aan",
+4
+],
+[
+"chompit",
+2
+]
+],
+"hbo:7793": [
+[
+"shor",
+1
+]
+],
+"hbo:7794": [
+[
+"kou",
+2
+]
+],
+"hbo:7812a": [
+[
+"ben dong",
+6
+],
+[
+"worship",
+5
+],
+[
+"dem worship",
+3
+],
+[
+"dem ben dong",
+2
+],
+[
+"yu ben dong",
+1
+]
+],
+"hbo:7819": [
+[
+"kil",
+6
+],
+[
+"im kil",
+1
+]
+],
+"hbo:7822": [
+[
+"suor dem",
+2
+],
+[
+"suor",
+1
+]
+],
+"hbo:7832": [
+[
+"daans",
+1
+]
+],
+"hbo:7837": [
+[
+"die lait",
+1
+]
+],
+"hbo:7843": [
+[
+"mash op",
+5
+],
+[
+"ago mash op",
+1
+],
+[
+"du wikid sitn",
+1
+],
+[
+"du wosa",
+1
+],
+[
+"dem mash op",
+1
+]
+],
+"hbo:7845": [
+[
+"ratn griev",
+1
+]
+],
+"hbo:7848": [
+[
+"akieshya",
+1
+]
+],
+"hbo:7851": [
+[
+"shitim",
+1
+]
+],
+"hbo:7852": [
+[
+"beks wid bad bad",
+1
+]
+],
+"hbo:7860": [
+[
+"man dem",
+1
+],
+[
+"afisa dem",
+1
+]
+],
+"hbo:7872": [
+[
+"uol",
+1
+]
+],
+"hbo:7873": [
+[
+"bizi",
+1
+]
+],
+"hbo:7879": [
+[
+"tingk tingk",
+1
+]
+],
+"hbo:7880": [
+[
+"bush",
+1
+],
+[
+"bush dem",
+1
+]
+],
+"hbo:7891": [
+[
+"sing",
+3
+],
+[
+"mi ago sing",
+1
+]
+],
+"hbo:7892a": [
+[
+"sang",
+1
+]
+],
+"hbo:7896": [
+[
+"mi ago mek",
+1
+]
+],
+"hbo:7901": [
+[
+"lidong",
+3
+],
+[
+"kom sliip",
+2
+],
+[
+"sliip",
+1
+],
+[
+"dem sliip",
+1
+],
+[
+"yu lidong",
+1
+],
+[
+"im sliip",
+1
+],
+[
+"ded",
+1
+]
+],
+"hbo:7911": [
+[
+"ago figet",
+1
+]
+],
+"hbo:7919": [
+[
+"mek waiz",
+1
+],
+[
+"du gud",
+1
+]
+],
+"hbo:7921": [
+[
+"mi luuz pikni dem luuz",
+1
+]
+],
+"hbo:7925": [
+[
+"get op suun",
+2
+],
+[
+"dem get op suun maanin",
+1
+],
+[
+"dem get op suun suun",
+1
+],
+[
+"get op suun suun",
+1
+],
+[
+"uova uova",
+1
+]
+],
+"hbo:7926": [
+[
+"shuolda",
+3
+]
+],
+"hbo:7927a": [
+[
+"shekem",
+6
+]
+],
+"hbo:7931": [
+[
+"im put",
+1
+],
+[
+"mi ago liv",
+1
+],
+[
+"tap",
+1
+],
+[
+"mek liv",
+1
+]
+],
+"hbo:7934": [
+[
+"nieba",
+1
+]
+],
+"hbo:7939": [
+[
+"pie",
+1
+]
+],
+"hbo:7958": [
+[
+"kwiel dem",
+1
+]
+],
+"hbo:7965": [
+[
+"piis",
+4
+],
+[
+"aal rait",
+3
+],
+[
+"gud",
+1
+],
+[
+"du",
+1
+],
+[
+"im aal rait",
+1
+]
+],
+"hbo:7969": [
+[
+"chrii",
+15
+],
+[
+"fuo",
+2
+],
+[
+"totiin",
+1
+]
+],
+"hbo:7970": [
+[
+"toti",
+3
+],
+[
+"faati faiv",
+1
+]
+],
+"hbo:7971": [
+[
+"sen",
+30
+],
+[
+"let go",
+7
+],
+[
+"im chrech out",
+3
+],
+[
+"im sen out",
+3
+],
+[
+"dem sen",
+3
+],
+[
+"sen out",
+2
+],
+[
+"chrech out",
+2
+],
+[
+"mi sen",
+2
+]
+],
+"hbo:7972": [
+[
+"sen",
+1
+]
+],
+"hbo:7974": [
+[
+"shiila",
+2
+]
+],
+"hbo:7979": [
+[
+"tiebl",
+1
+]
+],
+"hbo:7989": [
+[
+"big man in chaaj",
+1
+]
+],
+"hbo:7991": [
+[
+"liida",
+1
+]
+],
+"hbo:7991b": [
+[
+"myuuzik sitn",
+1
+]
+],
+"hbo:7992": [
+[
+"tord",
+6
+],
+[
+"wan opstiez",
+1
+]
+],
+"hbo:7993": [
+[
+"chuo",
+3
+],
+[
+"im fling",
+2
+],
+[
+"shi lef",
+1
+],
+[
+"unu fling",
+1
+],
+[
+"fling",
+1
+],
+[
+"dash dong",
+1
+],
+[
+"dash",
+1
+],
+[
+"ton we",
+1
+]
+],
+"hbo:7998": [
+[
+"tek fram enimi",
+1
+]
+],
+"hbo:7999": [
+[
+"dem mek piis",
+1
+],
+[
+"don",
+1
+]
+],
+"hbo:8002": [
+[
+"sakrifais piis",
+1
+],
+[
+"piis",
+1
+]
+],
+"hbo:8003": [
+[
+"uol aat",
+2
+]
+],
+"hbo:8004": [
+[
+"sielem",
+1
+]
+],
+"hbo:8010": [
+[
+"salaman",
+5
+]
+],
+"hbo:8025": [
+[
+"jraa out",
+1
+]
+],
+"hbo:8027": [
+[
+"du tord taim",
+1
+],
+[
+"dem du tord taim",
+1
+]
+],
+"hbo:8032": [
+[
+"bifuo",
+1
+]
+],
+"hbo:8033": [
+[
+"de",
+25
+],
+[
+"de de",
+2
+],
+[
+"iina",
+2
+],
+[
+"we",
+1
+],
+[
+"pan",
+1
+]
+],
+"hbo:8034": [
+[
+"niem",
+21
+],
+[
+"im",
+8
+],
+[
+"ar",
+1
+]
+],
+"hbo:8035": [
+[
+"shem",
+3
+]
+],
+"hbo:8040": [
+[
+"lef",
+2
+]
+],
+"hbo:8050": [
+[
+"samwel",
+7
+],
+[
+"im",
+1
+]
+],
+"hbo:8055": [
+[
+"im ago glad",
+1
+]
+],
+"hbo:8057": [
+[
+"api",
+2
+]
+],
+"hbo:8064": [
+[
+"skai",
+25
+],
+[
+"evn",
+10
+],
+[
+"di skai",
+1
+]
+],
+"hbo:8066": [
+[
+"iet",
+1
+]
+],
+"hbo:8071": [
+[
+"kluoz",
+4
+]
+],
+"hbo:8081": [
+[
+"ail",
+8
+]
+],
+"hbo:8082": [
+[
+"rich",
+1
+]
+],
+"hbo:8083": [
+[
+"iet",
+1
+]
+],
+"hbo:8084": [
+[
+"ieti siks",
+1
+],
+[
+"ieti",
+1
+]
+],
+"hbo:8085": [
+[
+"ier",
+20
+],
+[
+"lisn",
+12
+],
+[
+"mi ier",
+4
+],
+[
+"yu lisn",
+2
+],
+[
+"im lisn",
+2
+],
+[
+"dem lisn",
+2
+],
+[
+"go andastan",
+1
+],
+[
+"yu du",
+1
+]
+],
+"hbo:8088": [
+[
+"niem",
+1
+]
+],
+"hbo:8089": [
+[
+"ier",
+1
+]
+],
+"hbo:8095": [
+[
+"simiyan",
+1
+]
+],
+"hbo:8098": [
+[
+"shemaiya",
+1
+]
+],
+"hbo:8104": [
+[
+"kip",
+6
+],
+[
+"unu kip",
+2
+],
+[
+"gyaad",
+1
+],
+[
+"mos kip",
+1
+],
+[
+"unu fi kip",
+1
+],
+[
+"kip main",
+1
+],
+[
+"mek shuor",
+1
+],
+[
+"yu ago kip",
+1
+]
+],
+"hbo:8111": [
+[
+"samieriya",
+6
+]
+],
+"hbo:8121": [
+[
+"son",
+4
+]
+],
+"hbo:8130": [
+[
+"iet",
+2
+],
+[
+"dem iet",
+1
+],
+[
+"enimi dem",
+1
+]
+],
+"hbo:8138a": [
+[
+"av",
+1
+],
+[
+"du agen",
+1
+],
+[
+"dem du agen",
+1
+]
+],
+"hbo:8141": [
+[
+"ier",
+44
+],
+[
+"tuu ier",
+3
+],
+[
+"ieti siks",
+2
+],
+[
+"wan ier",
+2
+],
+[
+"ier dem",
+1
+],
+[
+"ier uol",
+1
+]
+],
+"hbo:8145": [
+[
+"sekan",
+6
+],
+[
+"wan migl",
+1
+],
+[
+"sekan taim",
+1
+]
+],
+"hbo:8147": [
+[
+"tuu",
+23
+],
+[
+"tuu tuu",
+1
+],
+[
+"twelv",
+1
+],
+[
+"twenti tuu",
+1
+],
+[
+"sekan",
+1
+]
+],
+"hbo:8152": [
+[
+"shainaa",
+1
+]
+],
+"hbo:8154": [
+[
+"tiif",
+1
+],
+[
+"tiif dem ruob",
+1
+]
+],
+"hbo:8155": [
+[
+"ruob",
+1
+]
+],
+"hbo:8159": [
+[
+"pie main",
+1
+]
+],
+"hbo:8163": [
+[
+"ful ier",
+1
+]
+],
+"hbo:8163a": [
+[
+"ram",
+1
+]
+],
+"hbo:8179": [
+[
+"giet dem",
+1
+],
+[
+"tong",
+1
+],
+[
+"giet",
+1
+]
+],
+"hbo:8181": [
+[
+"ier",
+1
+]
+],
+"hbo:8184": [
+[
+"wiit",
+1
+]
+],
+"hbo:8193": [
+[
+"said",
+5
+],
+[
+"langwij",
+4
+],
+[
+"wa se",
+1
+]
+],
+"hbo:8198": [
+[
+"sorvant gyal",
+5
+],
+[
+"mi sorvant gyal",
+1
+],
+[
+"sliev gyal",
+1
+]
+],
+"hbo:8199": [
+[
+"joj",
+5
+],
+[
+"joj dem",
+3
+],
+[
+"mek joj",
+1
+]
+],
+"hbo:8201": [
+[
+"jojment",
+2
+]
+],
+"hbo:8210": [
+[
+"ron out",
+1
+]
+],
+"hbo:8242": [
+[
+"bag",
+2
+],
+[
+"krokos bag",
+1
+]
+],
+"hbo:8247": [
+[
+"nots",
+1
+]
+],
+"hbo:8248": [
+[
+"gi fi jringk",
+1
+],
+[
+"mek jringk",
+1
+],
+[
+"gi jringk",
+1
+]
+],
+"hbo:8267": [
+[
+"lai",
+2
+]
+],
+"hbo:8269": [
+[
+"liida",
+3
+],
+[
+"in chaaj",
+1
+],
+[
+"man in chaaj",
+1
+],
+[
+"baas",
+1
+],
+[
+"ed",
+1
+],
+[
+"ruula",
+1
+]
+],
+"hbo:8283": [
+[
+"siera",
+10
+]
+],
+"hbo:8286": [
+[
+"serog",
+1
+]
+],
+"hbo:8297": [
+[
+"sierai",
+10
+]
+],
+"hbo:8313": [
+[
+"bon",
+3
+],
+[
+"unu bon",
+1
+]
+],
+"hbo:8317": [
+[
+"mek ful op",
+1
+],
+[
+"ful op",
+1
+],
+[
+"dem kyan pred out",
+1
+],
+[
+"dem ton nofa",
+1
+],
+[
+"ago ful op",
+1
+]
+],
+"hbo:8318": [
+[
+"wid nof nof",
+1
+]
+],
+"hbo:8334": [
+[
+"im sorv",
+1
+]
+],
+"hbo:8336": [
+[
+"linin",
+1
+]
+],
+"hbo:8337": [
+[
+"siks",
+5
+],
+[
+"ieti siks",
+1
+],
+[
+"ten",
+1
+]
+],
+"hbo:8345": [
+[
+"siks",
+2
+]
+],
+"hbo:8346": [
+[
+"siksti",
+1
+]
+],
+"hbo:8354": [
+[
+"jringk",
+5
+],
+[
+"im jringk",
+2
+],
+[
+"ago jringk",
+1
+]
+],
+"hbo:8378": [
+[
+"nais",
+1
+]
+],
+"hbo:8380": [
+[
+"twin",
+1
+]
+],
+"hbo:8384": [
+[
+"fig",
+1
+]
+],
+"hbo:8389": [
+[
+"luk",
+2
+]
+],
+"hbo:8392": [
+[
+"aak",
+22
+],
+[
+"baaskit",
+2
+]
+],
+"hbo:8403": [
+[
+"plan",
+1
+]
+],
+"hbo:8414": [
+[
+"no shiep",
+1
+]
+],
+"hbo:8415": [
+[
+"di diip waata",
+1
+]
+],
+"hbo:8432": [
+[
+"migl",
+6
+],
+[
+"iina",
+6
+],
+[
+"mongks",
+5
+],
+[
+"di migl",
+2
+],
+[
+"wid",
+1
+],
+[
+"chuu",
+1
+],
+[
+"it",
+1
+]
+],
+"hbo:8446": [
+[
+"go spai",
+4
+],
+[
+"spai",
+2
+],
+[
+"fain",
+1
+],
+[
+"dem spai",
+1
+],
+[
+"unu spai",
+1
+]
+],
+"hbo:8451": [
+[
+"laa",
+6
+]
+],
+"hbo:8453": [
+[
+"piipl liv",
+1
+]
+],
+"hbo:8478": [
+[
+"anda",
+8
+],
+[
+"insteda",
+3
+],
+[
+"di plies",
+1
+],
+[
+"we de",
+1
+],
+[
+"dong",
+1
+],
+[
+"dong fut",
+1
+],
+[
+"fi",
+1
+],
+[
+"roun",
+1
+]
+],
+"hbo:8482": [
+[
+"wan dongstiez",
+1
+]
+],
+"hbo:8484": [
+[
+"migl",
+1
+]
+],
+"hbo:8492": [
+[
+"nyuu wain",
+1
+]
+],
+"hbo:8518": [
+[
+"eng",
+1
+]
+],
+"hbo:8519": [
+[
+"grombl",
+3
+]
+],
+"hbo:8522": [
+[
+"aro bag",
+1
+]
+],
+"hbo:8535": [
+[
+"kwaiyat",
+1
+]
+],
+"hbo:8543": [
+[
+"fram",
+1
+]
+],
+"hbo:8544": [
+[
+"luk laik",
+1
+]
+],
+"hbo:8548": [
+[
+"fiel",
+1
+]
+],
+"hbo:8549": [
+[
+"wa rait no du notn rang",
+1
+],
+[
+"notn rang",
+1
+],
+[
+"widout wid",
+1
+],
+[
+"uol",
+1
+],
+[
+"aat",
+1
+]
+],
+"hbo:8552": [
+[
+"laas",
+1
+],
+[
+"ded out",
+1
+],
+[
+"til don",
+1
+],
+[
+"tap at aal",
+1
+],
+[
+"don",
+1
+]
+],
+"hbo:8569": [
+[
+"ton gens",
+1
+]
+],
+"hbo:8574": [
+[
+"plies dem kuk",
+1
+]
+],
+"hbo:8577": [
+[
+"animal dem iina di sii",
+1
+]
+],
+"hbo:8582": [
+[
+"waak bout",
+1
+],
+[
+"schrie laas",
+1
+]
+],
+"hbo:8585": [
+[
+"chrench",
+2
+]
+],
+"hbo:8591": [
+[
+"dem tek mek preke",
+1
+]
+],
+"hbo:8596": [
+[
+"tambarin",
+3
+]
+],
+"hbo:8609": [
+[
+"dem suo tugeda",
+1
+]
+],
+"hbo:8610": [
+[
+"shi grab",
+1
+],
+[
+"grab",
+1
+],
+[
+"dem grab",
+1
+]
+],
+"hbo:8628": [
+[
+"bluo",
+7
+],
+[
+"dem bluo",
+1
+]
+],
+"hbo:8639": [
+[
+"diip diip sliip",
+1
+]
+],
+"hbo:8641": [
+[
+"gif",
+2
+]
+],
+"hbo:8643": [
+[
+"loud",
+1
+],
+[
+"shout",
+1
+]
+],
+"hbo:8646": [
+[
+"tera",
+1
+]
+],
+"hbo:8659": [
+[
+"taashish",
+1
+]
+],
+"hbo:8664": [
+[
+"tishbait",
+1
+]
+],
+"hbo:8668": [
+[
+"win",
+1
+]
+],
+"hbo:8669": [
+[
+"waahn",
+1
+]
+],
+"hbo:8671": [
+[
+"nain",
+2
+]
+],
+"hbo:8672": [
+[
+"nainti nain",
+1
+]
+],
+"hbo:8673": [
+[
+"nainti nain",
+1
+]
+]
+}
+}
